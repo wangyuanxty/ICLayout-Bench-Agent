@@ -1,0 +1,19 @@
+# Local scratch: checks, scripts, extracted text
+.work/
+
+# Third-party materials fetched on demand (see README)
+data/
+references/*.pdf
+ICLayout-Bench/
+
+# Python / editor / OS noise
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Local Claude Code overrides
+.claude/settings.local.json
