@@ -1,0 +1,1168 @@
+{
+  "mode": "post_layout",
+  "task_sha256": "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54",
+  "tool_time_limits": false,
+  "task_witnessed": false,
+  "engine_sha256": {
+    "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+    "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+    "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+    "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+    "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+    "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+    "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+    "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+  },
+  "plan": {
+    "sha256": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d",
+    "format": "json",
+    "bytes": 11496,
+    "path": "artifacts/df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d"
+  },
+  "backends": {
+    "circuit.simulate": {
+      "adapter": "ngspice-docker",
+      "adapter_sha256": "7737127096c7ea9b33ebe490125ec8d88b4088c07753ef368f9e7bb1abe8a6c8",
+      "compatibility": null,
+      "resistor_formulation": "conductance",
+      "max_parallel_jobs": 8,
+      "threads": 1,
+      "cpu_budget": 8,
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OMP_THREAD_LIMIT": "1"
+      },
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "******\n** ngspice-47 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2026, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n** Creation Date: Wed Dec  2 06:15:04 UTC 2026\n******",
+      "timeout_seconds": 120.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "support_sha256": "c267854b30957850099388498f55c00d80d54d46ddf06f710fc74574c38a3938"
+    },
+    "layout.artifact": {
+      "adapter": "klayout-docker",
+      "check": "artifact",
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "KLayout 0.30.13",
+      "timeout_seconds": 120.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "adapter_sha256": "58214b99249f07518d05bea5aea541ff97720dae2e6072ece1578d7d9e0c15db",
+      "runner_sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+      "settings": {},
+      "layout_derivation_sha256": "d9f5e11044e15c20d12b04eb8ff395c1cf76deb82c031834551f48768d6118bc",
+      "support_sha256": null
+    },
+    "layout.drc": {
+      "adapter": "klayout-docker",
+      "check": "drc",
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "KLayout 0.30.13",
+      "timeout_seconds": 120.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "adapter_sha256": "58214b99249f07518d05bea5aea541ff97720dae2e6072ece1578d7d9e0c15db",
+      "runner_sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+      "settings": {
+        "variables": {},
+        "deck": "upstream/drc.lydrc",
+        "required_categories": [
+          "'WELL.1'",
+          "'WELL.3'",
+          "'WELL.4'",
+          "'VT.1'",
+          "'POLY.1'",
+          "'POLY.3'",
+          "'POLY.4'",
+          "'POLY.5'",
+          "'POLY.6'",
+          "'ACTIVE.1'",
+          "'ACTIVE.2'",
+          "'ACTIVE.3'",
+          "'ACTIVE.4'",
+          "'IMPLANT.1'",
+          "'IMPLANT.2'",
+          "'IMPLANT.3'",
+          "'IMPLANT.4'",
+          "'IMPLANT.5'",
+          "'CONTACT.1'",
+          "'CONTACT.2'",
+          "'CONTACT.3'",
+          "'CONTACT.4'",
+          "'CONTACT.5'",
+          "'CONTACT.6'",
+          "'METAL1.1'",
+          "'METAL1.2'",
+          "'METAL1.3'",
+          "'METAL1.4'",
+          "'METAL1.5'",
+          "'METAL1.6'",
+          "'METAL1.7'",
+          "'METAL1.8'",
+          "'METAL1.9'",
+          "'VIA1.1'",
+          "'VIA1.2'",
+          "'VIA1.3'",
+          "'VIA1.4'",
+          "'METAL2.1'",
+          "'METAL2.2'",
+          "'METAL2.3'",
+          "'METAL2.4'",
+          "'METAL2.5'",
+          "'METAL2.6'",
+          "'METAL2.7'",
+          "'METAL2.8'",
+          "'METAL2.9'",
+          "'VIA2.1'",
+          "'VIA2.2'",
+          "'VIA2.3'",
+          "'VIA2.4'",
+          "'METAL3.1'",
+          "'METAL3.2'",
+          "'METAL3.3'",
+          "'METAL3.4'",
+          "'METAL3.5'",
+          "'METAL3.6'",
+          "'METAL3.7'",
+          "'METAL3.8'",
+          "'METAL3.9'",
+          "'VIA3.1'",
+          "'VIA3.2'",
+          "'VIA3.3'",
+          "'VIA3.4'",
+          "'METAL4.1'",
+          "'METAL4.2'",
+          "'METAL4.6'",
+          "'METAL4.7'",
+          "'METAL4.8'",
+          "'VIA4.1'",
+          "'VIA4.2'",
+          "'VIA4.3'",
+          "'VIA4.4'",
+          "'METAL5.1'",
+          "'METAL5.2'",
+          "'METAL5.6'",
+          "'METAL5.7'",
+          "'METAL5.8'",
+          "'VIA5.1'",
+          "'VIA5.2'",
+          "'VIA5.3'",
+          "'VIA5.4'",
+          "'METAL6.1'",
+          "'METAL6.2'",
+          "'METAL6.6'",
+          "'METAL6.7'",
+          "'METAL6.8'",
+          "'VIA6.1'",
+          "'VIA6.2'",
+          "'VIA6.3'",
+          "'VIA6.4'",
+          "'METAL7.1'",
+          "'METAL7.2'",
+          "'METAL7.7'",
+          "'METAL7.8'",
+          "'METAL7.9'",
+          "'VIA7.3'",
+          "'VIA7.4'",
+          "'METAL8.1'",
+          "'METAL8.2'",
+          "'METAL8.7'",
+          "'METAL8.8'",
+          "'METAL8.9'",
+          "'VIA8.1'",
+          "'VIA8.2'",
+          "'VIA8.3'",
+          "'VIA8.4'",
+          "'METAL9.1'",
+          "'METAL9.2'",
+          "'METAL9.7'",
+          "'METAL9.8'",
+          "'METAL9.9'",
+          "'VIA9.1'",
+          "'VIA9.2'",
+          "'VIA9.3'",
+          "'VIA9.4'",
+          "'METAL10.1'",
+          "'METAL10.2'",
+          "'METAL10.7'",
+          "'METAL10.8'",
+          "'METAL10.9'",
+          "'GRID: vertexes on layer well not on grid of 0.0025'",
+          "'GRID: vertexes on layer active not on grid of 0.0025'",
+          "'GRID: vertexes on layer vtg not on grid of 0.0025'",
+          "'GRID: vertexes on layer vth not on grid of 0.0025'",
+          "'GRID: vertexes on layer pplus not on grid of 0.0025'",
+          "'GRID: vertexes on layer nplus not on grid of 0.0025'",
+          "'GRID: vertexes on layer poly not on grid of 0.0025'",
+          "'GRID: vertexes on layer thkox not on grid of 0.0025'",
+          "'GRID: vertexes on layer cont not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal1 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via1 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal2 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via2 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal3 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via3 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal4 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via4 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal5 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via5 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal6 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via6 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal7 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via7 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal8 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via8 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal9 not on grid of 0.0025'",
+          "'GRID: vertexes on layer via9 not on grid of 0.0025'",
+          "'GRID: vertexes on layer metal10 not on grid of 0.0025'",
+          "METAL1_ANTENNA",
+          "METAL2_ANTENNA",
+          "METAL3_ANTENNA",
+          "METAL4_ANTENNA",
+          "METAL5_ANTENNA",
+          "METAL6_ANTENNA",
+          "METAL7_ANTENNA",
+          "METAL8_ANTENNA",
+          "METAL9_ANTENNA",
+          "METAL10_ANTENNA"
+        ]
+      },
+      "layout_derivation_sha256": "d9f5e11044e15c20d12b04eb8ff395c1cf76deb82c031834551f48768d6118bc",
+      "support_sha256": "709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f"
+    },
+    "layout.extract_rc": {
+      "adapter": "magic-rc-docker",
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "8.3.701",
+      "timeout_seconds": 120.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "adapter_sha256": "71236a01a225e28e194f74f4148b81e32fa0dfafeff9293c78fb4976e94b60e4",
+      "port_alias_sha256": "6494d4cba0728fcdad83ba1ac2e01dd9f5457ca92b0ebe4489be4d2aae8306bf",
+      "interface_check_sha256": "46bfd1bb0d12df87766e94e6086ccd1d2043c9ec85322593fbfe0548dfbd33dc",
+      "support_sha256": "5488ea57e60359cb279a01aec76d872f7b3b0ec52e65376617bcd4753b7612dc",
+      "technology": "freepdk45.tech",
+      "tech_name": "freepdk45",
+      "extract_style": "spice3(sim)",
+      "parasitics": "distributed_rc",
+      "wire_resistance": true,
+      "capacitance_threshold_ff": 0.0,
+      "gds_readonly": false,
+      "gds_ignore_layers": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          230,
+          0
+        ],
+        [
+          239,
+          0
+        ]
+      ],
+      "label_layers": [
+        [
+          9,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          29,
+          0
+        ]
+      ],
+      "case_insensitive_ports": true,
+      "grid_subdivision": 1,
+      "flatten": true,
+      "resistance_threshold_mohm": 0,
+      "minimum_resistance_mohm": 0,
+      "minimum_delay_ps": 0,
+      "simplify_resistance": false,
+      "merge_devices": "none",
+      "same_conductor_ports": "rejected",
+      "resistance_net_selection": "all"
+    },
+    "layout.geometry": {
+      "adapter": "klayout-geometry-docker",
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "KLayout 0.30.13",
+      "timeout_seconds": 60.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "adapter_sha256": "8eb1de47e5113030ced847dbc9b914a1a51a42f273b3ce9b7cf9c5f7c177a418",
+      "scripts": {
+        "geometry_runner.py": "aeb27d2303d9544a223dd558b64a8567d43e9f3569633780fb06160720ab2653",
+        "klayout_runner.py": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486"
+      }
+    },
+    "layout.lvs": {
+      "adapter": "klayout-docker",
+      "check": "lvs",
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "tool_version": "KLayout 0.30.13",
+      "timeout_seconds": 120.0,
+      "limits": {
+        "cpus": null,
+        "memory_mb": null,
+        "pids": null
+      },
+      "retry_policy": {
+        "max_attempts": 3,
+        "backoff_seconds": 1,
+        "max_backoff_seconds": 2
+      },
+      "executable_workspace": false,
+      "execution_sha256": "3ce7e7a510b87c859390617d778def7c9dbbe1d9beba9713d3850e8b1948f8e2",
+      "adapter_sha256": "58214b99249f07518d05bea5aea541ff97720dae2e6072ece1578d7d9e0c15db",
+      "runner_sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+      "settings": {
+        "variables": {},
+        "deck": "upstream/lvs.lylvs",
+        "layer_names": {
+          "metal1": "metal1"
+        },
+        "flatten": true,
+        "default_report": "lvs_report.lvsdb",
+        "port_matching": "native"
+      },
+      "layout_derivation_sha256": "d9f5e11044e15c20d12b04eb8ff395c1cf76deb82c031834551f48768d6118bc",
+      "support_sha256": "709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f"
+    }
+  },
+  "inputs": {
+    "candidate": {
+      "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+      "format": "gds",
+      "bytes": 178,
+      "path": "artifacts/4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7"
+    },
+    "input:constraints": {
+      "sha256": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+      "format": "json",
+      "bytes": 1165,
+      "path": "artifacts/f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137"
+    },
+    "input:netlist": {
+      "sha256": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+      "format": "spice",
+      "bytes": 3487,
+      "path": "artifacts/1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0"
+    },
+    "input:ngspice_startup": {
+      "sha256": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+      "format": "text",
+      "bytes": 18,
+      "path": "artifacts/2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    },
+    "input:performance": {
+      "sha256": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+      "format": "spice",
+      "bytes": 2016,
+      "path": "artifacts/a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542"
+    },
+    "task": {
+      "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+      "format": "json",
+      "bytes": 13545,
+      "path": "artifacts/7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959"
+    }
+  },
+  "jobs": {
+    "artifact": {
+      "status": "passed",
+      "reason": "",
+      "elapsed_seconds": 0.5653164309999283,
+      "operation": "layout.artifact",
+      "stage": "check",
+      "gate": "artifact",
+      "requires": [],
+      "parameters": {},
+      "inputs": {
+        "layout": {
+          "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+          "format": "gds",
+          "bytes": 178
+        },
+        "task": {
+          "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "format": "json",
+          "bytes": 13545
+        }
+      },
+      "outputs": {},
+      "evidence": {
+        "console": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "format": "text",
+          "bytes": 0,
+          "path": "artifacts/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "result.json": {
+          "sha256": "7f4e21b3548e7c25c309dbd0940ec1c3e6f21eecee012f0dbcfcc0b38c41951c",
+          "format": "json",
+          "bytes": 57,
+          "path": "artifacts/7f4e21b3548e7c25c309dbd0940ec1c3e6f21eecee012f0dbcfcc0b38c41951c"
+        },
+        "tool.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "format": "text",
+          "bytes": 0,
+          "path": "artifacts/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "runner": {
+          "sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+          "format": "python",
+          "bytes": 15372,
+          "path": "artifacts/f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486"
+        },
+        "configuration": {
+          "sha256": "a63f610f5cc7a46306aeb4a60e64f39ea729450a819b6a2040a1fe82102c3fbf",
+          "format": "json",
+          "bytes": 68,
+          "path": "artifacts/a63f610f5cc7a46306aeb4a60e64f39ea729450a819b6a2040a1fe82102c3fbf"
+        }
+      },
+      "measurements": {}
+    },
+    "drc": {
+      "status": "failed",
+      "reason": "Unexpected DRC violations found",
+      "elapsed_seconds": 2.3216274359999716,
+      "operation": "layout.drc",
+      "stage": "check",
+      "gate": "drc",
+      "requires": [],
+      "parameters": {},
+      "inputs": {
+        "layout": {
+          "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+          "format": "gds",
+          "bytes": 178
+        },
+        "task": {
+          "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "format": "json",
+          "bytes": 13545
+        }
+      },
+      "outputs": {},
+      "evidence": {
+        "support_manifest": {
+          "sha256": "709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f",
+          "format": "json",
+          "bytes": 722,
+          "path": "artifacts/709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f"
+        },
+        "console": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "format": "text",
+          "bytes": 0,
+          "path": "artifacts/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "result.json": {
+          "sha256": "61648281957067c203b6181bd3d8b749e6d8ee119f5d07a20c959d289702e8aa",
+          "format": "json",
+          "bytes": 4816,
+          "path": "artifacts/61648281957067c203b6181bd3d8b749e6d8ee119f5d07a20c959d289702e8aa"
+        },
+        "tool.log": {
+          "sha256": "4d1f315ff234fbb0d339a29bb17ab62544a722c05215113a7417d73b9c4d9772",
+          "format": "text",
+          "bytes": 63427,
+          "path": "artifacts/4d1f315ff234fbb0d339a29bb17ab62544a722c05215113a7417d73b9c4d9772"
+        },
+        "report.db": {
+          "sha256": "23377c1f8c1316c86e2f8141f3f6dc6b8007e1627b45cf4d368b7129e4d5388e",
+          "format": "klayout-drc",
+          "bytes": 29393,
+          "path": "artifacts/23377c1f8c1316c86e2f8141f3f6dc6b8007e1627b45cf4d368b7129e4d5388e"
+        },
+        "complete.txt": {
+          "sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+          "format": "text",
+          "bytes": 9,
+          "path": "artifacts/37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1"
+        },
+        "runner": {
+          "sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+          "format": "python",
+          "bytes": 15372,
+          "path": "artifacts/f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486"
+        },
+        "configuration": {
+          "sha256": "07470d243312d32a8e55c9c44e55ac2188575168608cdf598d32b867d2b7aaa4",
+          "format": "json",
+          "bytes": 3531,
+          "path": "artifacts/07470d243312d32a8e55c9c44e55ac2188575168608cdf598d32b867d2b7aaa4"
+        }
+      },
+      "measurements": {}
+    },
+    "lvs": {
+      "status": "failed",
+      "reason": "LVS circuit, device, parameter or connectivity mismatch",
+      "elapsed_seconds": 2.1180503850000605,
+      "operation": "layout.lvs",
+      "stage": "check",
+      "gate": "lvs",
+      "requires": [],
+      "parameters": {},
+      "inputs": {
+        "layout": {
+          "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+          "format": "gds",
+          "bytes": 178
+        },
+        "netlist": {
+          "sha256": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+          "format": "spice",
+          "bytes": 3487
+        },
+        "task": {
+          "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "format": "json",
+          "bytes": 13545
+        }
+      },
+      "outputs": {},
+      "evidence": {
+        "support_manifest": {
+          "sha256": "709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f",
+          "format": "json",
+          "bytes": 722,
+          "path": "artifacts/709c1726cb714d11b91fd3e1e2e5f2ad45a958631522cd14c9e567b3641a144f"
+        },
+        "console": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "format": "text",
+          "bytes": 0,
+          "path": "artifacts/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "result.json": {
+          "sha256": "36f51e41a23710f29687a36ec3c84d0cc8f1206842dd7e94d5f8cd625a2057b2",
+          "format": "json",
+          "bytes": 241,
+          "path": "artifacts/36f51e41a23710f29687a36ec3c84d0cc8f1206842dd7e94d5f8cd625a2057b2"
+        },
+        "tool.log": {
+          "sha256": "2b23db05feba57db2c066d10cd9d2a9ede96e73a8a64b541fb07f77d5e3bf113",
+          "format": "text",
+          "bytes": 8775,
+          "path": "artifacts/2b23db05feba57db2c066d10cd9d2a9ede96e73a8a64b541fb07f77d5e3bf113"
+        },
+        "report.db": {
+          "sha256": "9bce3127a83a5c8b3ac58e70e442c25efd3711a14f7685c01c13f7e8d7c65f7a",
+          "format": "klayout-lvs",
+          "bytes": 2301,
+          "path": "artifacts/9bce3127a83a5c8b3ac58e70e442c25efd3711a14f7685c01c13f7e8d7c65f7a"
+        },
+        "complete.txt": {
+          "sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+          "format": "text",
+          "bytes": 9,
+          "path": "artifacts/37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1"
+        },
+        "extracted.spice": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "format": "spice",
+          "bytes": 0,
+          "path": "artifacts/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "layer-map.json": {
+          "sha256": "f70461b2a1eae5ed9ee9d2021c9f0cb78fd03fd68273e2e60f61f19117eb30dc",
+          "format": "json",
+          "bytes": 16,
+          "path": "artifacts/f70461b2a1eae5ed9ee9d2021c9f0cb78fd03fd68273e2e60f61f19117eb30dc"
+        },
+        "flat-candidate.gds": {
+          "sha256": "19cd169bd622e7be39642bcd7127753142b4b5f0501b91b81a1b6ed8b41b6145",
+          "format": "gds",
+          "bytes": 178,
+          "path": "artifacts/19cd169bd622e7be39642bcd7127753142b4b5f0501b91b81a1b6ed8b41b6145"
+        },
+        "runner": {
+          "sha256": "f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486",
+          "format": "python",
+          "bytes": 15372,
+          "path": "artifacts/f57fe15a03f3c8dfab6f16d8eeb9a34a61fafeabb3b128435f1001f6f2483486"
+        },
+        "configuration": {
+          "sha256": "a51d7cdd153b152cc280ef1b565cad4ac8dbf3bcd7669e3d060ef4fd2139b252",
+          "format": "json",
+          "bytes": 255,
+          "path": "artifacts/a51d7cdd153b152cc280ef1b565cad4ac8dbf3bcd7669e3d060ef4fd2139b252"
+        }
+      },
+      "measurements": {}
+    },
+    "geometry": {
+      "status": "blocked",
+      "reason": "Prerequisites did not pass: drc, lvs",
+      "elapsed_seconds": 0.0,
+      "operation": "layout.geometry",
+      "stage": "check",
+      "gate": "constraint",
+      "requires": [
+        "artifact",
+        "drc",
+        "lvs"
+      ],
+      "parameters": {},
+      "inputs": {
+        "constraints": {
+          "sha256": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+          "format": "json",
+          "bytes": 1165
+        },
+        "layout": {
+          "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+          "format": "gds",
+          "bytes": 178
+        },
+        "task": {
+          "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "format": "json",
+          "bytes": 13545
+        }
+      },
+      "outputs": {},
+      "evidence": {},
+      "measurements": {}
+    },
+    "parasitics": {
+      "status": "blocked",
+      "reason": "Prerequisites did not pass: drc, geometry, lvs",
+      "elapsed_seconds": 0.0,
+      "operation": "layout.extract_rc",
+      "stage": "extract",
+      "gate": null,
+      "requires": [
+        "artifact",
+        "drc",
+        "geometry",
+        "lvs"
+      ],
+      "parameters": {
+        "ports": [
+          "A1",
+          "A2",
+          "ZN",
+          "VDD",
+          "VSS"
+        ]
+      },
+      "inputs": {
+        "layout": {
+          "sha256": "4dff148145fbb7cdf1da355d9d02576366b98675113b31db011cba2f2a4938f7",
+          "format": "gds",
+          "bytes": 178
+        },
+        "task": {
+          "sha256": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "format": "json",
+          "bytes": 13545
+        }
+      },
+      "outputs": {},
+      "evidence": {},
+      "measurements": {}
+    },
+    "nominal": {
+      "status": "blocked",
+      "reason": "Prerequisites did not pass: parasitics",
+      "elapsed_seconds": 0.0,
+      "operation": "circuit.simulate",
+      "stage": "simulate",
+      "gate": null,
+      "requires": [
+        "parasitics"
+      ],
+      "parameters": {
+        "exports": {
+          "waveform": "waveform.raw"
+        },
+        "measurements": {
+          "delay_a1_fall_2": "s",
+          "delay_a1_rise_7": "s",
+          "delay_a2_fall_6": "s",
+          "delay_a2_rise_3": "s",
+          "state_0": "V",
+          "state_1": "V",
+          "state_2": "V",
+          "state_3": "V",
+          "state_4": "V",
+          "state_5": "V",
+          "state_6": "V",
+          "state_7": "V",
+          "state_8": "V",
+          "supply": "W",
+          "transition_a1_fall_2": "s",
+          "transition_a1_rise_7": "s",
+          "transition_a2_fall_6": "s",
+          "transition_a2_rise_3": "s"
+        }
+      },
+      "inputs": {
+        "deck": {
+          "sha256": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+          "format": "spice",
+          "bytes": 2016
+        },
+        "startup": {
+          "sha256": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+          "format": "text",
+          "bytes": 18
+        }
+      },
+      "outputs": {},
+      "evidence": {},
+      "measurements": {}
+    }
+  },
+  "metrics": {
+    "functional_area": {
+      "category": "physical",
+      "unit": "um2",
+      "direction": "minimize",
+      "lower": null,
+      "upper": null,
+      "aggregation": "max",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "geometry:area": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: drc, lvs"
+        }
+      }
+    },
+    "state_0": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_0": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_1": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_1": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_2": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "minimize",
+      "lower": null,
+      "upper": 0.1,
+      "aggregation": "max",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_2": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_3": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_3": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_4": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_4": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_5": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_5": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_6": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "minimize",
+      "lower": null,
+      "upper": 0.1,
+      "aggregation": "max",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_6": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_7": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_7": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "state_8": {
+      "category": "performance",
+      "unit": "V",
+      "direction": "maximize",
+      "lower": 0.9,
+      "upper": null,
+      "aggregation": "min",
+      "dimension": null,
+      "baseline": [],
+      "normalization": null,
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:state_8": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "supply": {
+      "category": "performance",
+      "unit": "W",
+      "direction": "minimize",
+      "lower": 0.0,
+      "upper": null,
+      "aggregation": "max",
+      "dimension": "supply",
+      "baseline": [
+        "source_nominal:supply"
+      ],
+      "normalization": "ratio",
+      "scale": 1e-12,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:supply": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "propagation_delay": {
+      "category": "performance",
+      "unit": "s",
+      "direction": "minimize",
+      "lower": 0.0,
+      "upper": null,
+      "aggregation": "max",
+      "dimension": "response",
+      "baseline": [
+        "source_nominal:delay_a1_fall_2",
+        "source_nominal:delay_a2_rise_3",
+        "source_nominal:delay_a2_fall_6",
+        "source_nominal:delay_a1_rise_7"
+      ],
+      "normalization": "ratio",
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:delay_a1_fall_2": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:delay_a2_rise_3": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:delay_a2_fall_6": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:delay_a1_rise_7": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    },
+    "output_transition": {
+      "category": "performance",
+      "unit": "s",
+      "direction": "minimize",
+      "lower": 0.0,
+      "upper": null,
+      "aggregation": "max",
+      "dimension": "response",
+      "baseline": [
+        "source_nominal:transition_a1_fall_2",
+        "source_nominal:transition_a2_rise_3",
+        "source_nominal:transition_a2_fall_6",
+        "source_nominal:transition_a1_rise_7"
+      ],
+      "normalization": "ratio",
+      "scale": null,
+      "quality_target": null,
+      "quality_target_rationale": null,
+      "value": null,
+      "status": "blocked",
+      "observations": {
+        "nominal:transition_a1_fall_2": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:transition_a2_rise_3": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:transition_a2_fall_6": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        },
+        "nominal:transition_a1_rise_7": {
+          "status": "blocked",
+          "reason": "Prerequisites did not pass: parasitics"
+        }
+      }
+    }
+  },
+  "outcome": "failed",
+  "physical_valid": false,
+  "specs_pass": null,
+  "task_success": false,
+  "quality_eligible": false,
+  "score": {
+    "method": "layout",
+    "value": 0.0,
+    "maximum": 100,
+    "reference": 100,
+    "components": {
+      "G": 0.0,
+      "E": null,
+      "Q": null
+    },
+    "dimensions": {},
+    "metrics": {},
+    "credited_metrics": {},
+    "area": null,
+    "weights": {
+      "functional_area": 0.35,
+      "output_transition": 0.2,
+      "propagation_delay": 0.45,
+      "supply": 0.0
+    }
+  },
+  "elapsed_seconds": 5.013189147000048
+}

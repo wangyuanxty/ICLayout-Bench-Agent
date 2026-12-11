@@ -1,0 +1,1760 @@
+"polygons" in: drc.lydrc:48
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"polygons" in: drc.lydrc:49
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:50
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:51
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:52
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:53
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 420.00M
+"polygons" in: drc.lydrc:54
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:55
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:56
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:57
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:58
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:59
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:60
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"polygons" in: drc.lydrc:61
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:62
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:63
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:64
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:65
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:66
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:67
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:68
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:69
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:70
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:71
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 421.00M
+"polygons" in: drc.lydrc:72
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"polygons" in: drc.lydrc:73
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"polygons" in: drc.lydrc:74
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"polygons" in: drc.lydrc:75
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"polygons" in: drc.lydrc:76
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"or" in: drc.lydrc:79
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"&" in: drc.lydrc:80
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"or" in: drc.lydrc:81
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+DRC section
+"&" in: drc.lydrc:95
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"output" in: drc.lydrc:95
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 422.00M
+"space" in: drc.lydrc:97
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"output" in: drc.lydrc:97
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"space" in: drc.lydrc:98
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"output" in: drc.lydrc:98
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"separation" in: drc.lydrc:99
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"output" in: drc.lydrc:99
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"-" in: drc.lydrc:100
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 423.00M
+"output" in: drc.lydrc:100
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"-" in: drc.lydrc:101
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"output" in: drc.lydrc:101
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"width" in: drc.lydrc:104
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"output" in: drc.lydrc:104
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"separation" in: drc.lydrc:105
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"enclosing" in: drc.lydrc:111
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"polygons" in: drc.lydrc:111
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"without_area" in: drc.lydrc:111
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"output" in: drc.lydrc:111
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"enclosing" in: drc.lydrc:112
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"polygons" in: drc.lydrc:112
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 424.00M
+"without_area" in: drc.lydrc:112
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"output" in: drc.lydrc:112
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"-" in: drc.lydrc:113
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"separation" in: drc.lydrc:113
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"polygons" in: drc.lydrc:113
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"without_area" in: drc.lydrc:113
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"output" in: drc.lydrc:113
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"space" in: drc.lydrc:114
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"output" in: drc.lydrc:114
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 425.00M
+"width" in: drc.lydrc:117
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 427.00M
+"output" in: drc.lydrc:117
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 427.00M
+"space" in: drc.lydrc:118
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 428.00M
+"output" in: drc.lydrc:118
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 428.00M
+"enclosing" in: drc.lydrc:119
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 428.00M
+"output" in: drc.lydrc:119
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"-" in: drc.lydrc:120
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"output" in: drc.lydrc:120
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"separation" in: drc.lydrc:123
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"polygons" in: drc.lydrc:123
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"without_area" in: drc.lydrc:123
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"output" in: drc.lydrc:123
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"separation" in: drc.lydrc:124
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"polygons" in: drc.lydrc:124
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"without_area" in: drc.lydrc:124
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 429.00M
+"output" in: drc.lydrc:124
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"width" in: drc.lydrc:125
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"output" in: drc.lydrc:125
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"space" in: drc.lydrc:126
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 430.00M
+"output" in: drc.lydrc:126
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"&" in: drc.lydrc:127
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"output" in: drc.lydrc:127
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"edges" in: drc.lydrc:131
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"without_length" in: drc.lydrc:131
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"output" in: drc.lydrc:131
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"space" in: drc.lydrc:132
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"output" in: drc.lydrc:132
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 430.00M
+"-" in: drc.lydrc:133
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"-" in: drc.lydrc:133
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"-" in: drc.lydrc:133
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"output" in: drc.lydrc:133
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"enclosing" in: drc.lydrc:134
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"output" in: drc.lydrc:134
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"enclosing" in: drc.lydrc:135
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"output" in: drc.lydrc:135
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 431.00M
+"separation" in: drc.lydrc:136
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"output" in: drc.lydrc:136
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"width" in: drc.lydrc:139
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 431.00M
+"output" in: drc.lydrc:139
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"space" in: drc.lydrc:140
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"output" in: drc.lydrc:140
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"enclosing" in: drc.lydrc:141
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"second_edges" in: drc.lydrc:141
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"width" in: drc.lydrc:142
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"polygons" in: drc.lydrc:144
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"interacting" in: drc.lydrc:144
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"output" in: drc.lydrc:144
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"enclosing" in: drc.lydrc:146
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 432.00M
+"second_edges" in: drc.lydrc:146
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"width" in: drc.lydrc:147
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 433.00M
+"polygons" in: drc.lydrc:149
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"interacting" in: drc.lydrc:149
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"output" in: drc.lydrc:149
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 433.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"edges" in: drc.lydrc:152
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"with_length" in: drc.lydrc:152
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"space" in: drc.lydrc:152
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"output" in: drc.lydrc:152
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"edges" in: drc.lydrc:153
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"with_length" in: drc.lydrc:153
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"space" in: drc.lydrc:153
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"output" in: drc.lydrc:153
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 434.00M
+"edges" in: drc.lydrc:154
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"with_length" in: drc.lydrc:154
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"space" in: drc.lydrc:154
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"output" in: drc.lydrc:154
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"edges" in: drc.lydrc:155
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"with_length" in: drc.lydrc:155
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"space" in: drc.lydrc:155
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"output" in: drc.lydrc:155
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"edges" in: drc.lydrc:156
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 435.00M
+"with_length" in: drc.lydrc:156
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"space" in: drc.lydrc:156
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"output" in: drc.lydrc:156
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"edges" in: drc.lydrc:160
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 436.00M
+"without_length" in: drc.lydrc:160
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"output" in: drc.lydrc:160
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"space" in: drc.lydrc:161
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"output" in: drc.lydrc:161
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"-" in: drc.lydrc:162
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"output" in: drc.lydrc:162
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"-" in: drc.lydrc:163
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"output" in: drc.lydrc:163
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 436.00M
+"width" in: drc.lydrc:166
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"output" in: drc.lydrc:166
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"space" in: drc.lydrc:167
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"output" in: drc.lydrc:167
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"enclosing" in: drc.lydrc:168
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"second_edges" in: drc.lydrc:168
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"width" in: drc.lydrc:169
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"polygons" in: drc.lydrc:171
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"interacting" in: drc.lydrc:171
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"output" in: drc.lydrc:171
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 437.00M
+"enclosing" in: drc.lydrc:173
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"second_edges" in: drc.lydrc:173
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"width" in: drc.lydrc:174
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"polygons" in: drc.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"interacting" in: drc.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"output" in: drc.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 438.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"edges" in: drc.lydrc:179
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"with_length" in: drc.lydrc:179
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"space" in: drc.lydrc:179
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"output" in: drc.lydrc:179
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"edges" in: drc.lydrc:180
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"with_length" in: drc.lydrc:180
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 439.00M
+"space" in: drc.lydrc:180
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"output" in: drc.lydrc:180
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 440.00M
+"edges" in: drc.lydrc:181
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"with_length" in: drc.lydrc:181
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"space" in: drc.lydrc:181
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"output" in: drc.lydrc:181
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"edges" in: drc.lydrc:182
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"with_length" in: drc.lydrc:182
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"space" in: drc.lydrc:182
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"output" in: drc.lydrc:182
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"edges" in: drc.lydrc:183
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 440.00M
+"with_length" in: drc.lydrc:183
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"space" in: drc.lydrc:183
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:183
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"edges" in: drc.lydrc:187
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"without_length" in: drc.lydrc:187
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:187
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"space" in: drc.lydrc:188
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:188
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"-" in: drc.lydrc:189
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:189
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"-" in: drc.lydrc:190
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:190
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"width" in: drc.lydrc:193
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:193
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"space" in: drc.lydrc:194
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"output" in: drc.lydrc:194
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"enclosing" in: drc.lydrc:195
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"second_edges" in: drc.lydrc:195
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"width" in: drc.lydrc:196
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"polygons" in: drc.lydrc:198
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"interacting" in: drc.lydrc:198
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 441.00M
+"output" in: drc.lydrc:198
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 441.00M
+"enclosing" in: drc.lydrc:200
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"second_edges" in: drc.lydrc:200
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"width" in: drc.lydrc:201
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"polygons" in: drc.lydrc:203
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"interacting" in: drc.lydrc:203
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"output" in: drc.lydrc:203
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 442.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 443.00M
+"edges" in: drc.lydrc:206
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"with_length" in: drc.lydrc:206
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"space" in: drc.lydrc:206
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"output" in: drc.lydrc:206
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"edges" in: drc.lydrc:207
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"with_length" in: drc.lydrc:207
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"space" in: drc.lydrc:207
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"output" in: drc.lydrc:207
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"edges" in: drc.lydrc:208
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"with_length" in: drc.lydrc:208
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"space" in: drc.lydrc:208
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 443.00M
+"output" in: drc.lydrc:208
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"edges" in: drc.lydrc:209
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"with_length" in: drc.lydrc:209
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 443.00M
+"space" in: drc.lydrc:209
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"output" in: drc.lydrc:209
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"edges" in: drc.lydrc:210
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"with_length" in: drc.lydrc:210
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"space" in: drc.lydrc:210
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"output" in: drc.lydrc:210
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"edges" in: drc.lydrc:214
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"without_length" in: drc.lydrc:214
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"output" in: drc.lydrc:214
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"space" in: drc.lydrc:215
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"output" in: drc.lydrc:215
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"-" in: drc.lydrc:216
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"output" in: drc.lydrc:216
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 444.00M
+"-" in: drc.lydrc:217
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:217
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:220
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:220
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:221
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:221
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:223
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:223
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:223
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:223
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:224
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:224
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:224
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:224
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:225
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 445.00M
+"with_length" in: drc.lydrc:225
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:225
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:225
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:229
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"without_length" in: drc.lydrc:229
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:229
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:230
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:230
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:231
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:231
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:232
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:232
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:235
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:235
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:236
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:236
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:238
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:238
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:238
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:238
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:239
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:239
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:239
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:239
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:240
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:240
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:240
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:240
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:244
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"without_length" in: drc.lydrc:244
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:244
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:245
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:245
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:246
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:246
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:247
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:247
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:250
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:250
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:251
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:251
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:253
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:253
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:253
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:253
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:254
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:254
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:254
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:254
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 445.00M
+"edges" in: drc.lydrc:255
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:255
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:255
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:255
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:259
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"without_length" in: drc.lydrc:259
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:259
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:260
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:260
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:261
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:261
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:262
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:262
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:265
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:265
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:266
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:266
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:268
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:268
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:268
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:268
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:269
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:269
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:269
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:269
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:270
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:270
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:270
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:270
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:274
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"without_length" in: drc.lydrc:274
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:274
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:275
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:275
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:276
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:276
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:277
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:277
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:280
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:280
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:281
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:281
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:283
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:283
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:283
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:283
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:284
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:284
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:284
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:284
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:285
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:285
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:285
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:285
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 445.00M
+"edges" in: drc.lydrc:289
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"without_length" in: drc.lydrc:289
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:289
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:290
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:290
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:291
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:291
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"-" in: drc.lydrc:292
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:292
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"width" in: drc.lydrc:295
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:295
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:296
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:296
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"edges" in: drc.lydrc:298
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"with_length" in: drc.lydrc:298
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"space" in: drc.lydrc:298
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 445.00M
+"output" in: drc.lydrc:298
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:299
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"with_length" in: drc.lydrc:299
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:299
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:299
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:300
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"with_length" in: drc.lydrc:300
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:300
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:300
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:304
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"without_length" in: drc.lydrc:304
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:304
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:305
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:305
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"-" in: drc.lydrc:306
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:306
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"-" in: drc.lydrc:307
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:307
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"width" in: drc.lydrc:310
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:310
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:311
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:311
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"sized" in: drc.lydrc:91
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:313
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"with_length" in: drc.lydrc:313
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:313
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:313
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:314
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"with_length" in: drc.lydrc:314
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:314
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:314
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"edges" in: drc.lydrc:315
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"with_length" in: drc.lydrc:315
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"space" in: drc.lydrc:315
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:315
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+GRID section
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 3 (flat)  3 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 3 (flat)  3 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 3 (flat)  3 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"ongrid" in: drc.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"polygons" in: drc.lydrc:332
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:333
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+ANTENNA section
+"-" in: drc.lydrc:342
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"&" in: drc.lydrc:342
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:350
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:350
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:350
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:356
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:356
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:356
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:362
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:362
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:362
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:368
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:368
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:368
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:374
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:374
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:374
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:380
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:380
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:380
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:386
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:386
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:386
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:392
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:392
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:392
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:398
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:398
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:398
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:404
+    Elapsed: 0.000s  Memory: 446.00M
+"antenna_check" in: drc.lydrc:404
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+"output" in: drc.lydrc:404
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 446.00M
+Writing report database: /workspace/report.db ..
+Total elapsed: 0.410s  Memory: 446.00M
+DRC finished at : 3:19:49  -  DRC duration =  0 hrs. 0 min. 0 sec.

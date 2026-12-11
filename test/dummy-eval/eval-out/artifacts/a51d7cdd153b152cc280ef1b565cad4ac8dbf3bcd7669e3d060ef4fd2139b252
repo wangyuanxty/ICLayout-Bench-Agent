@@ -1,0 +1,1 @@
+{"check": "lvs", "top_cell": "NAND2_X1", "max_bytes": 10485760, "subcircuit": "NAND2_X1", "variables": {}, "deck": "upstream/lvs.lylvs", "layer_names": {"metal1": "metal1"}, "flatten": true, "default_report": "lvs_report.lvsdb", "port_matching": "native"}

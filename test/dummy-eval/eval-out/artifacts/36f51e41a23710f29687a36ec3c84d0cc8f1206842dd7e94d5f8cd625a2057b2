@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "reason": "LVS circuit, device, parameter or connectivity mismatch",
+  "details": {
+    "circuits": [
+      {
+        "layout": null,
+        "reference": "NAND2_X1",
+        "status": "Mismatch"
+      }
+    ]
+  }
+}

@@ -22,12 +22,23 @@ evaluated with DRC/LVS, parasitic extraction and post-layout simulation.
 ├── .claude/                # local Claude Code project settings
 ├── data/                   # downloaded dataset (not tracked)
 ├── references/             # paper PDF (not tracked)
-└── ICLayout-Bench/         # upstream benchmark clone (not tracked)
+├── ICLayout-Bench/         # upstream benchmark clone (not tracked)
+├── test/                   # environment checks and evaluator smoke tests
+└── experiments/            # model runs and scored artifacts
 ```
 
 The dataset, the paper PDF and the upstream benchmark checkout are
 third-party materials with their own licenses. They are intentionally **not
 tracked** in this repository; fetch them with the commands below.
+
+## Results
+
+| Run | Task | Harness / model / effort | Score | Outcome |
+|---|---|---|---|---|
+| [20261211-nand2-claude-deepseek-flash-medium](experiments/20261211-nand2-claude-deepseek-flash-medium/) | `NAND2_X1` | Claude Code / `deepseek-flash` / medium | **86.92** | pass |
+
+See [experiments/](experiments/) for scored artifacts and [test/](test/) for
+environment and evaluator smoke-test evidence.
 
 ## Fetch third-party materials
 

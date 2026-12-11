@@ -1,0 +1,1633 @@
+{
+  "format": "participant-result",
+  "identity": {
+    "endpoint": null,
+    "image": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+    "benchmark": {
+      "version": "0.9.1",
+      "commit": "1f11ef9109a191ef121a2a6ac168eb86b7c4fd75"
+    },
+    "cli_version": "2.1.277 (Claude Code)",
+    "plan": [
+      {
+        "harness": "claude-code",
+        "harness_home": "/home/agent/claude-profile",
+        "model": "deepseek-flash",
+        "repetitions": 1,
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null,
+          "name": "core",
+          "split": "test",
+          "index_sha256": "9750ab6f6be48d706b375b9734e955aa56e2a681306791739f0e199b6a006386",
+          "local_files_only": false
+        },
+        "name": "experiment-medium",
+        "effort": "medium",
+        "resolved": {
+          "harness": "claude-code",
+          "model": "deepseek-flash",
+          "effort_requested": "medium",
+          "effort_resolved": "medium",
+          "effort_source": "experiment",
+          "provider_effective_effort": null,
+          "auth_method": "api"
+        },
+        "tasks": [
+          "freepdk45.nangate45-pdk.NAND2_X1"
+        ]
+      }
+    ],
+    "inputs": {
+      "freepdk45.nangate45-pdk.NAND2_X1": {
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null
+        },
+        "case_sha256": "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54",
+        "pdk_sha256": "742a50ec359f9e94a045dd7d38fa0c1312f38b8a415fb1b59b91eb28f1468700",
+        "pdk_files_sha256": {},
+        "inputs": {
+          "description": "ff582389c5b89fe49606edc1ad3cb22647c316f0f5c3bac09d1bf35b6030d255",
+          "netlist": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+          "performance": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+          "ngspice_startup": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+          "constraints": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+          "evaluation": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d"
+        }
+      }
+    }
+  },
+  "state": "finished",
+  "summary": {
+    "name": "experiment-medium",
+    "harness": "claude-code",
+    "model": "deepseek-flash",
+    "effort_requested": "medium",
+    "effort_resolved": "medium",
+    "effort_source": "experiment",
+    "provider_effective_effort": null,
+    "auth_method": "api",
+    "failure": null,
+    "state": "finished",
+    "session_id": "e7a870680b2b4fc69e6c0e3df02eb831",
+    "outcome": "pass",
+    "score": 86.91518710685452,
+    "task_success": true,
+    "evaluation_mode": "self_run",
+    "harness_error": null,
+    "result": "result.json",
+    "repetition": 1,
+    "directory": "freepdk45.nangate45-pdk.NAND2_X1/20261211-115526-164374",
+    "task": "freepdk45.nangate45-pdk.NAND2_X1"
+  },
+  "files": [
+    "final.gds",
+    "evaluation/plan.json",
+    "evaluation/inputs/0350723d612d2d2530bb1f8f1e4fcbc8222d958e238dd97e11ef8018591c9883",
+    "evaluation/inputs/f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+    "evaluation/inputs/1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+    "evaluation/inputs/2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+    "evaluation/inputs/a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+    "evaluation/inputs/7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+    "evaluation/artifact-console",
+    "evaluation/artifact-result.json",
+    "evaluation/artifact-runner",
+    "evaluation/artifact-configuration",
+    "evaluation/drc-support_manifest",
+    "evaluation/drc-result.json",
+    "evaluation/drc-tool.log",
+    "evaluation/drc-report.db",
+    "evaluation/drc-complete.txt",
+    "evaluation/drc-configuration",
+    "evaluation/lvs-database",
+    "evaluation/lvs-binding",
+    "evaluation/lvs-result.json",
+    "evaluation/lvs-tool.log",
+    "evaluation/lvs-extracted.spice",
+    "evaluation/lvs-layer-map.json",
+    "evaluation/lvs-flat-candidate.gds",
+    "evaluation/lvs-configuration",
+    "evaluation/geometry-result.json",
+    "evaluation/geometry-geometry_runner.py",
+    "evaluation/geometry-configuration",
+    "evaluation/parasitics-netlist",
+    "evaluation/parasitics-support_manifest",
+    "evaluation/parasitics-port_aliases",
+    "evaluation/parasitics-alias_helper",
+    "evaluation/parasitics-extraction.gds",
+    "evaluation/parasitics-preparation-check.json",
+    "evaluation/parasitics-console",
+    "evaluation/parasitics-script",
+    "evaluation/parasitics-interface",
+    "evaluation/parasitics-interface_checker",
+    "evaluation/parasitics-import_technology",
+    "evaluation/parasitics-interface_check",
+    "evaluation/parasitics-extraction.ext",
+    "evaluation/parasitics-resistance.ext",
+    "evaluation/parasitics-topology.spice",
+    "evaluation/nominal-waveform",
+    "evaluation/nominal-support_manifest",
+    "evaluation/nominal-effective_startup",
+    "evaluation/nominal-console",
+    "evaluation/nominal-log",
+    "evaluation/report.json",
+    "agent.jsonl",
+    "native/claude/debug/380946102680494681d21d5d1605b82f.log",
+    "native/claude/projects/-home-agent-results-nand2-host-freepdk45-nangate45-pdk-NAND2-X1-20261211-115526-164374--runtime-participant--private-workspace/eef0ef96-04f2-4bbc-8fa4-2e048b004675.jsonl",
+    "native/native/isolation.json",
+    "evaluation/events.jsonl",
+    "checks/check-1/candidate.gds",
+    "checks/check-1/report.json",
+    "checks/check-1/participant-report.json",
+    "checks/check-1/evaluation/plan.json",
+    "checks/check-1/evaluation/inputs/43928260d79221ab32c7f79df76a3f82323a2923ea2077b246b20511e8221c70",
+    "checks/check-1/evaluation/inputs/f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+    "checks/check-1/evaluation/inputs/1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+    "checks/check-1/evaluation/inputs/2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+    "checks/check-1/evaluation/inputs/a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+    "checks/check-1/evaluation/inputs/7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+    "checks/check-1/evaluation/artifact-console",
+    "checks/check-1/evaluation/artifact-result.json",
+    "checks/check-1/evaluation/artifact-runner",
+    "checks/check-1/evaluation/artifact-configuration",
+    "checks/check-1/evaluation/drc-support_manifest",
+    "checks/check-1/evaluation/drc-result.json",
+    "checks/check-1/evaluation/drc-complete.txt",
+    "checks/check-1/evaluation/drc-configuration",
+    "checks/check-1/evaluation/lvs-database",
+    "checks/check-1/evaluation/lvs-binding",
+    "checks/check-1/evaluation/lvs-result.json",
+    "checks/check-1/evaluation/lvs-extracted.spice",
+    "checks/check-1/evaluation/lvs-layer-map.json",
+    "checks/check-1/evaluation/lvs-flat-candidate.gds",
+    "checks/check-1/evaluation/lvs-configuration",
+    "checks/check-1/evaluation/geometry-result.json",
+    "checks/check-1/evaluation/geometry-geometry_runner.py",
+    "checks/check-1/evaluation/geometry-configuration",
+    "checks/check-1/evaluation/parasitics-netlist",
+    "checks/check-1/evaluation/parasitics-support_manifest",
+    "checks/check-1/evaluation/parasitics-port_aliases",
+    "checks/check-1/evaluation/parasitics-alias_helper",
+    "checks/check-1/evaluation/parasitics-extraction.gds",
+    "checks/check-1/evaluation/parasitics-preparation-check.json",
+    "checks/check-1/evaluation/parasitics-script",
+    "checks/check-1/evaluation/parasitics-interface",
+    "checks/check-1/evaluation/parasitics-interface_checker",
+    "checks/check-1/evaluation/parasitics-import_technology",
+    "checks/check-1/evaluation/parasitics-interface_check",
+    "checks/check-1/evaluation/parasitics-extraction.ext",
+    "checks/check-1/evaluation/parasitics-resistance.ext",
+    "checks/check-1/evaluation/parasitics-topology.spice",
+    "checks/check-1/evaluation/nominal-waveform",
+    "checks/check-1/evaluation/nominal-support_manifest",
+    "checks/check-1/evaluation/nominal-effective_startup",
+    "checks/check-1/evaluation/nominal-log",
+    "checks/check-1/evaluation/report.json",
+    "checks/check-2/candidate.gds",
+    "checks/check-2/report.json",
+    "checks/check-2/participant-report.json",
+    "checks/check-2/evaluation/plan.json",
+    "checks/check-2/evaluation/inputs/0350723d612d2d2530bb1f8f1e4fcbc8222d958e238dd97e11ef8018591c9883",
+    "checks/check-2/evaluation/inputs/f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+    "checks/check-2/evaluation/inputs/1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+    "checks/check-2/evaluation/inputs/2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+    "checks/check-2/evaluation/inputs/a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+    "checks/check-2/evaluation/inputs/7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+    "checks/check-2/evaluation/artifact-console",
+    "checks/check-2/evaluation/artifact-result.json",
+    "checks/check-2/evaluation/artifact-runner",
+    "checks/check-2/evaluation/artifact-configuration",
+    "checks/check-2/evaluation/drc-support_manifest",
+    "checks/check-2/evaluation/drc-result.json",
+    "checks/check-2/evaluation/drc-complete.txt",
+    "checks/check-2/evaluation/drc-configuration",
+    "checks/check-2/evaluation/lvs-database",
+    "checks/check-2/evaluation/lvs-binding",
+    "checks/check-2/evaluation/lvs-result.json",
+    "checks/check-2/evaluation/lvs-extracted.spice",
+    "checks/check-2/evaluation/lvs-layer-map.json",
+    "checks/check-2/evaluation/lvs-flat-candidate.gds",
+    "checks/check-2/evaluation/lvs-configuration",
+    "checks/check-2/evaluation/geometry-result.json",
+    "checks/check-2/evaluation/geometry-geometry_runner.py",
+    "checks/check-2/evaluation/geometry-configuration",
+    "checks/check-2/evaluation/parasitics-netlist",
+    "checks/check-2/evaluation/parasitics-support_manifest",
+    "checks/check-2/evaluation/parasitics-port_aliases",
+    "checks/check-2/evaluation/parasitics-alias_helper",
+    "checks/check-2/evaluation/parasitics-extraction.gds",
+    "checks/check-2/evaluation/parasitics-preparation-check.json",
+    "checks/check-2/evaluation/parasitics-script",
+    "checks/check-2/evaluation/parasitics-interface",
+    "checks/check-2/evaluation/parasitics-interface_checker",
+    "checks/check-2/evaluation/parasitics-import_technology",
+    "checks/check-2/evaluation/parasitics-interface_check",
+    "checks/check-2/evaluation/parasitics-extraction.ext",
+    "checks/check-2/evaluation/parasitics-resistance.ext",
+    "checks/check-2/evaluation/parasitics-topology.spice",
+    "checks/check-2/evaluation/nominal-waveform",
+    "checks/check-2/evaluation/nominal-support_manifest",
+    "checks/check-2/evaluation/nominal-effective_startup",
+    "checks/check-2/evaluation/nominal-log",
+    "checks/check-2/evaluation/report.json",
+    "worker-events.jsonl",
+    "service-http.jsonl",
+    "service-lifecycle.jsonl",
+    "service-launch.jsonl",
+    "layout.png"
+  ],
+  "evaluation": {
+    "budget": {
+      "command_remaining_seconds": 0,
+      "evaluation_remaining_seconds": 0,
+      "message": "Session complete.",
+      "overrun_seconds": 0,
+      "phase": "complete",
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 3600
+      },
+      "remaining_seconds": 0,
+      "settlement_remaining_seconds": 0,
+      "solve_remaining_seconds": 0
+    },
+    "condition": {
+      "configuration_sha256": "2cd7c76fbfb49ae4610cdc9bed7f81172ed7a1c8ea3966260815a70cd29e3afa",
+      "harness_id": "iclayout-claude-code",
+      "harness_kind": "agent",
+      "harness_version": "1",
+      "model": "deepseek-flash",
+      "prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostics": {
+      "completed": 2,
+      "elapsed_seconds": 15.661318433000815,
+      "requests": 2
+    },
+    "evaluation_mode": "self_run",
+    "evidence": [],
+    "failure_category": null,
+    "failure_reason": null,
+    "failure_scope": "session",
+    "limits": {
+      "checkpoint": {
+        "compression_level": 1,
+        "idle_seconds": 60,
+        "total_seconds": 300
+      },
+      "cpus": null,
+      "max_candidate_bytes": 10485760,
+      "max_command_seconds": null,
+      "max_file_bytes": 4194304,
+      "max_log_bytes": 4194304,
+      "max_response_bytes": 8388608,
+      "memory_mb": null,
+      "opinion_requests": 0,
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 3600
+      },
+      "pids": null,
+      "wall_seconds": 3600,
+      "workspace_mb": 2048
+    },
+    "metrics": {
+      "functional_area": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "physical",
+        "dimension": null,
+        "direction": "minimize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "geometry:area": {
+            "status": "passed",
+            "value": 1.1410000000000002
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "um2",
+        "upper": null,
+        "value": 1.1410000000000002
+      },
+      "output_transition": {
+        "aggregation": "max",
+        "baseline": [
+          "source_nominal:transition_a1_fall_2",
+          "source_nominal:transition_a2_rise_3",
+          "source_nominal:transition_a2_fall_6",
+          "source_nominal:transition_a1_rise_7"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "nominal:transition_a1_fall_2": {
+            "status": "passed",
+            "value": 1.81925e-11
+          },
+          "nominal:transition_a1_rise_7": {
+            "status": "passed",
+            "value": 1.06814e-11
+          },
+          "nominal:transition_a2_fall_6": {
+            "status": "passed",
+            "value": 1.81919e-11
+          },
+          "nominal:transition_a2_rise_3": {
+            "status": "passed",
+            "value": 1.18142e-11
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "s",
+        "upper": null,
+        "value": 1.81925e-11
+      },
+      "propagation_delay": {
+        "aggregation": "max",
+        "baseline": [
+          "source_nominal:delay_a1_fall_2",
+          "source_nominal:delay_a2_rise_3",
+          "source_nominal:delay_a2_fall_6",
+          "source_nominal:delay_a1_rise_7"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "nominal:delay_a1_fall_2": {
+            "status": "passed",
+            "value": 1.53725e-11
+          },
+          "nominal:delay_a1_rise_7": {
+            "status": "passed",
+            "value": 1.01104e-11
+          },
+          "nominal:delay_a2_fall_6": {
+            "status": "passed",
+            "value": 1.62626e-11
+          },
+          "nominal:delay_a2_rise_3": {
+            "status": "passed",
+            "value": 1.09448e-11
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "s",
+        "upper": null,
+        "value": 1.62626e-11
+      },
+      "state_0": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_0": {
+            "status": "passed",
+            "value": 0.999997
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999997
+      },
+      "state_1": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_1": {
+            "status": "passed",
+            "value": 0.999973
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999973
+      },
+      "state_2": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "minimize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "nominal:state_2": {
+            "status": "passed",
+            "value": 0.000210307
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": 0.1,
+        "value": 0.000210307
+      },
+      "state_3": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_3": {
+            "status": "passed",
+            "value": 0.999818
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999818
+      },
+      "state_4": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_4": {
+            "status": "passed",
+            "value": 0.999999
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999999
+      },
+      "state_5": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_5": {
+            "status": "passed",
+            "value": 0.999957
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999957
+      },
+      "state_6": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "minimize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "nominal:state_6": {
+            "status": "passed",
+            "value": 0.000214941
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": 0.1,
+        "value": 0.000214941
+      },
+      "state_7": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_7": {
+            "status": "passed",
+            "value": 0.999973
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999973
+      },
+      "state_8": {
+        "aggregation": "min",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": 0.9,
+        "normalization": null,
+        "observations": {
+          "nominal:state_8": {
+            "status": "passed",
+            "value": 0.999938
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.999938
+      },
+      "supply": {
+        "aggregation": "max",
+        "baseline": [
+          "source_nominal:supply"
+        ],
+        "category": "performance",
+        "dimension": "supply",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "nominal:supply": {
+            "status": "passed",
+            "value": 3.65685e-06
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-12,
+        "status": "passed",
+        "unit": "W",
+        "upper": null,
+        "value": 3.65685e-06
+      }
+    },
+    "outcome": "pass",
+    "phase": "complete",
+    "protocol": "layout-http",
+    "provenance": {
+      "candidate": "server_observed",
+      "condition": "participant_reported",
+      "interaction": "server_observed",
+      "usage": "unknown"
+    },
+    "score": {
+      "area": {
+        "Q": 0.7857142857142855,
+        "credited_quality": 0.7857142857142855,
+        "metric": "functional_area",
+        "target": 0.8965,
+        "value": 1.1410000000000002
+      },
+      "components": {
+        "E": 0.9176920890053916,
+        "G": 1.0,
+        "Q": 0.7857142857142855
+      },
+      "credited_metrics": {
+        "output_transition": 0.9051575636152565,
+        "propagation_delay": 0.923318563063776,
+        "supply": 0.9366750244951189
+      },
+      "dimensions": {
+        "response": 0.9176920890053916,
+        "supply": null
+      },
+      "maximum": 100,
+      "method": "layout",
+      "metrics": {
+        "output_transition": 0.9051575636152565,
+        "propagation_delay": 0.923318563063776,
+        "supply": 0.9366750244951189
+      },
+      "reference": 100,
+      "value": 86.91518710685452,
+      "weights": {
+        "functional_area": 0.35,
+        "output_transition": 0.2,
+        "propagation_delay": 0.45,
+        "supply": 0.0
+      }
+    },
+    "session_id": "e7a870680b2b4fc69e6c0e3df02eb831",
+    "state": "complete",
+    "submission": {
+      "accepted_at": "2026-12-11T04:20:01.423509+00:00",
+      "candidate_sha256": "0350723d612d2d2530bb1f8f1e4fcbc8222d958e238dd97e11ef8018591c9883",
+      "sequence": 2,
+      "size_bytes": 3252,
+      "submission_id": "2"
+    },
+    "task_id": "freepdk45.nangate45-pdk.NAND2_X1",
+    "task_success": true,
+    "termination": "completed",
+    "tool_failures": {},
+    "tool_identity": {
+      "evaluator": {
+        "backends": {
+          "circuit.simulate": "31393c22c6f98053e5afc29cf63e102711a36a0d520a8ce2198372eb4b0c0968",
+          "layout.artifact": "fb38f96196f8d47f42f606ad8694c85cbf7670f44ef86a3502c8b66877369991",
+          "layout.drc": "cf5775216b804969be6c419c0f955cac7c6d494b61ec36e79e0a54aa4a42217c",
+          "layout.extract_rc": "a1903404a08cae23b10074b54bd983a2d834223d447dd784dfb828c0fb4f5708",
+          "layout.geometry": "2cbd1a9350132f717c0b0ce87617e5b2d684e213949408b235975b09a6d8faf1",
+          "layout.lvs": "1e7da6cf5975f49e4ccefd30f186c78014f5f86788b26be9cf5e095f71da94a2"
+        },
+        "format": "evaluator",
+        "implementation": {
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48"
+        },
+        "inputs": {
+          "input:constraints": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+          "input:description": "ff582389c5b89fe49606edc1ad3cb22647c316f0f5c3bac09d1bf35b6030d255",
+          "input:evaluation": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d",
+          "input:netlist": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+          "input:ngspice_startup": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+          "input:performance": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+          "task": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959"
+        },
+        "plan_sha256": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d",
+        "task_sha256": "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54"
+      },
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "public_revision": "sha256:a830377010261130a1d44137cdd66fd14849dde895c15c1ce1484cf72f7457bf",
+      "solver_resources": {
+        "manifest.json": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdk-environment.json": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/klayout/LICENSE": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/klayout/README.md": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/klayout/tech": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/magic": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/netgen": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "pdks/freepdk45/libs.tech/ngspice": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "support/klayout/LICENSE.klayout": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "support/klayout/upstream/drc.lydrc": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "support/klayout/upstream/lvs.lylvs": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "support/magic-vtl/freepdk45.tech": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488",
+        "support/models/tran_models": "ca0bf01763c15f8aa9a2d676880fd7a2fb5361c8b34f87f2964feaee9f416488"
+      }
+    },
+    "usage": {
+      "cached_input_tokens": null,
+      "cost": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null
+    },
+    "task_sha256": "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54"
+  },
+  "top_cell": "NAND2_X1",
+  "harness_stderr": "[claude-code:unrecognized_model] {\"model\":\"deepseek-flash\",\"query_source\":\"sdk\"}\n",
+  "execution": {
+    "error": null,
+    "failure": null,
+    "exit_code": 0,
+    "elapsed_seconds": 1573.399,
+    "final_receipt": {
+      "accepted_at": "2026-12-11T04:20:01.423509+00:00",
+      "sequence": 2,
+      "size_bytes": 3252,
+      "submission_id": "2"
+    }
+  },
+  "model_usage": {
+    "provenance": "participant_reported",
+    "aggregation": "sum_known",
+    "model": "deepseek-flash",
+    "requests": [
+      {
+        "id": "eef0ef96-04f2-4bbc-8fa4-2e048b004675:deepseek-flash",
+        "model": "deepseek-flash",
+        "input_tokens": 7081159,
+        "uncached_input_tokens": 580039,
+        "cached_input_tokens": 6501120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 277102,
+        "reasoning_output_tokens": 243832,
+        "currency": "USD",
+        "source": "agent.jsonl:modelUsage",
+        "scope": "session",
+        "cost": null,
+        "cost_source": null
+      }
+    ],
+    "request_count": null,
+    "record_count": 1,
+    "tokens": {
+      "input_tokens": 7081159,
+      "uncached_input_tokens": 580039,
+      "cached_input_tokens": 6501120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 277102,
+      "reasoning_output_tokens": 243832
+    },
+    "api_seconds": 1515.8,
+    "wall_seconds": 1573.399,
+    "cost": null,
+    "currency": "USD",
+    "cost_source": null,
+    "pricing": null,
+    "coverage": {
+      "input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "uncached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cache_write_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "reasoning_output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "elapsed_seconds": {
+        "known": 0,
+        "missing": 1
+      },
+      "cost": {
+        "known": 0,
+        "missing": 1
+      }
+    }
+  },
+  "checks": [
+    {
+      "sequence": 1,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 3252,
+        "path": "checks/check-1/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "input:description": "ff582389c5b89fe49606edc1ad3cb22647c316f0f5c3bac09d1bf35b6030d255",
+          "input:netlist": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+          "input:performance": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+          "input:ngspice_startup": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+          "input:constraints": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+          "input:evaluation": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d"
+        },
+        "backends": {
+          "layout.artifact": "fb38f96196f8d47f42f606ad8694c85cbf7670f44ef86a3502c8b66877369991",
+          "layout.drc": "cf5775216b804969be6c419c0f955cac7c6d494b61ec36e79e0a54aa4a42217c",
+          "layout.lvs": "1e7da6cf5975f49e4ccefd30f186c78014f5f86788b26be9cf5e095f71da94a2",
+          "layout.geometry": "2cbd1a9350132f717c0b0ce87617e5b2d684e213949408b235975b09a6d8faf1",
+          "layout.extract_rc": "a1903404a08cae23b10074b54bd983a2d834223d447dd784dfb828c0fb4f5708",
+          "circuit.simulate": "31393c22c6f98053e5afc29cf63e102711a36a0d520a8ce2198372eb4b0c0968"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 7.86261532700064,
+      "outcome": "passed",
+      "physical_valid": true,
+      "specs_pass": true,
+      "task_success": true,
+      "report": {
+        "format": "json",
+        "bytes": 47472,
+        "path": "checks/check-1/report.json"
+      },
+      "report_id": "check-1",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "passed",
+            "reason": ""
+          },
+          "lvs": {
+            "status": "passed",
+            "reason": ""
+          },
+          "geometry": {
+            "status": "passed",
+            "reason": ""
+          },
+          "parasitics": {
+            "status": "passed",
+            "reason": ""
+          },
+          "nominal": {
+            "status": "passed",
+            "reason": ""
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "passed",
+            "value": 1.1899,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "passed",
+                "value": 1.1899
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "state_0": {
+            "status": "passed",
+            "value": 0.999997,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_0": {
+                "status": "passed",
+                "value": 0.999997
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_1": {
+            "status": "passed",
+            "value": 0.999973,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_1": {
+                "status": "passed",
+                "value": 0.999973
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_2": {
+            "status": "passed",
+            "value": 0.000210928,
+            "unit": "V",
+            "lower": null,
+            "upper": 0.1,
+            "category": "performance",
+            "observations": {
+              "nominal:state_2": {
+                "status": "passed",
+                "value": 0.000210928
+              }
+            },
+            "shortfall": null,
+            "excess": 0
+          },
+          "state_3": {
+            "status": "passed",
+            "value": 0.999817,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_3": {
+                "status": "passed",
+                "value": 0.999817
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_4": {
+            "status": "passed",
+            "value": 0.999999,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_4": {
+                "status": "passed",
+                "value": 0.999999
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_5": {
+            "status": "passed",
+            "value": 0.999957,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_5": {
+                "status": "passed",
+                "value": 0.999957
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_6": {
+            "status": "passed",
+            "value": 0.000215646,
+            "unit": "V",
+            "lower": null,
+            "upper": 0.1,
+            "category": "performance",
+            "observations": {
+              "nominal:state_6": {
+                "status": "passed",
+                "value": 0.000215646
+              }
+            },
+            "shortfall": null,
+            "excess": 0
+          },
+          "state_7": {
+            "status": "passed",
+            "value": 0.999973,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_7": {
+                "status": "passed",
+                "value": 0.999973
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_8": {
+            "status": "passed",
+            "value": 0.999938,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_8": {
+                "status": "passed",
+                "value": 0.999938
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "supply": {
+            "status": "passed",
+            "value": 3.65993e-06,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:supply": {
+                "status": "passed",
+                "value": 3.65993e-06
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "propagation_delay": {
+            "status": "passed",
+            "value": 1.62775e-11,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:delay_a1_fall_2": {
+                "status": "passed",
+                "value": 1.53825e-11
+              },
+              "nominal:delay_a2_rise_3": {
+                "status": "passed",
+                "value": 1.09502e-11
+              },
+              "nominal:delay_a2_fall_6": {
+                "status": "passed",
+                "value": 1.62775e-11
+              },
+              "nominal:delay_a1_rise_7": {
+                "status": "passed",
+                "value": 1.01171e-11
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "output_transition": {
+            "status": "passed",
+            "value": 1.82132e-11,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:transition_a1_fall_2": {
+                "status": "passed",
+                "value": 1.82132e-11
+              },
+              "nominal:transition_a2_rise_3": {
+                "status": "passed",
+                "value": 1.18279e-11
+              },
+              "nominal:transition_a2_fall_6": {
+                "status": "passed",
+                "value": 1.82132e-11
+              },
+              "nominal:transition_a1_rise_7": {
+                "status": "passed",
+                "value": 1.06935e-11
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-1",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 68
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 4597,
+              "tool.log": 63434,
+              "report.db": 28189,
+              "complete.txt": 9,
+              "runner": 15372,
+              "configuration": 3531
+            },
+            "lvs": {
+              "console": 0,
+              "result.json": 684,
+              "tool.log": 8781,
+              "report.db": 5636,
+              "complete.txt": 9,
+              "extracted.spice": 691,
+              "layer-map.json": 16,
+              "flat-candidate.gds": 3252,
+              "runner": 15372,
+              "configuration": 255,
+              "database": 5636,
+              "binding": 228
+            },
+            "geometry": {
+              "console": 0,
+              "result.json": 433,
+              "geometry_runner.py": 7599,
+              "klayout_runner.py": 15372,
+              "configuration": 1304
+            },
+            "parasitics": {
+              "port_aliases": 515,
+              "alias_helper": 2259,
+              "alias_console": 0,
+              "extraction.gds": 2980,
+              "preparation-check.json": 399,
+              "console": 1976,
+              "script": 2952,
+              "interface": 266,
+              "interface_checker": 4159,
+              "import_technology": 44928,
+              "interface_check": 214,
+              "extracted_netlist": 4421,
+              "extraction.ext": 2311,
+              "resistance.ext": 3930,
+              "feedback.tcl": 0,
+              "topology.spice": 895,
+              "netlist": 4421
+            },
+            "nominal": {
+              "parameters": 0,
+              "effective_startup": 18,
+              "console": 513,
+              "log": 3103,
+              "waveform": 435036
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 3252,
+        "path": "checks/check-2/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "7afb54c634b882753cb81a5028c6ec0115d7627d7b30d195497728d91e7d2959",
+          "input:description": "ff582389c5b89fe49606edc1ad3cb22647c316f0f5c3bac09d1bf35b6030d255",
+          "input:netlist": "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0",
+          "input:performance": "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542",
+          "input:ngspice_startup": "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc",
+          "input:constraints": "f9d050c6093b175e812e43bd09a67de29bd5986b904c1f05be2d7006c5dd9137",
+          "input:evaluation": "df7a87a64463948ba5d0dc81bfd0dddf60ca4fa258f39022fc56da659375bd1d"
+        },
+        "backends": {
+          "layout.artifact": "fb38f96196f8d47f42f606ad8694c85cbf7670f44ef86a3502c8b66877369991",
+          "layout.drc": "cf5775216b804969be6c419c0f955cac7c6d494b61ec36e79e0a54aa4a42217c",
+          "layout.lvs": "1e7da6cf5975f49e4ccefd30f186c78014f5f86788b26be9cf5e095f71da94a2",
+          "layout.geometry": "2cbd1a9350132f717c0b0ce87617e5b2d684e213949408b235975b09a6d8faf1",
+          "layout.extract_rc": "a1903404a08cae23b10074b54bd983a2d834223d447dd784dfb828c0fb4f5708",
+          "circuit.simulate": "31393c22c6f98053e5afc29cf63e102711a36a0d520a8ce2198372eb4b0c0968"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 7.7987031060001755,
+      "outcome": "passed",
+      "physical_valid": true,
+      "specs_pass": true,
+      "task_success": true,
+      "report": {
+        "format": "json",
+        "bytes": 47520,
+        "path": "checks/check-2/report.json"
+      },
+      "report_id": "check-2",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "passed",
+            "reason": ""
+          },
+          "lvs": {
+            "status": "passed",
+            "reason": ""
+          },
+          "geometry": {
+            "status": "passed",
+            "reason": ""
+          },
+          "parasitics": {
+            "status": "passed",
+            "reason": ""
+          },
+          "nominal": {
+            "status": "passed",
+            "reason": ""
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "passed",
+            "value": 1.1410000000000002,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "passed",
+                "value": 1.1410000000000002
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "state_0": {
+            "status": "passed",
+            "value": 0.999997,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_0": {
+                "status": "passed",
+                "value": 0.999997
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_1": {
+            "status": "passed",
+            "value": 0.999973,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_1": {
+                "status": "passed",
+                "value": 0.999973
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_2": {
+            "status": "passed",
+            "value": 0.000210307,
+            "unit": "V",
+            "lower": null,
+            "upper": 0.1,
+            "category": "performance",
+            "observations": {
+              "nominal:state_2": {
+                "status": "passed",
+                "value": 0.000210307
+              }
+            },
+            "shortfall": null,
+            "excess": 0
+          },
+          "state_3": {
+            "status": "passed",
+            "value": 0.999818,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_3": {
+                "status": "passed",
+                "value": 0.999818
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_4": {
+            "status": "passed",
+            "value": 0.999999,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_4": {
+                "status": "passed",
+                "value": 0.999999
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_5": {
+            "status": "passed",
+            "value": 0.999957,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_5": {
+                "status": "passed",
+                "value": 0.999957
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_6": {
+            "status": "passed",
+            "value": 0.000214941,
+            "unit": "V",
+            "lower": null,
+            "upper": 0.1,
+            "category": "performance",
+            "observations": {
+              "nominal:state_6": {
+                "status": "passed",
+                "value": 0.000214941
+              }
+            },
+            "shortfall": null,
+            "excess": 0
+          },
+          "state_7": {
+            "status": "passed",
+            "value": 0.999973,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_7": {
+                "status": "passed",
+                "value": 0.999973
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "state_8": {
+            "status": "passed",
+            "value": 0.999938,
+            "unit": "V",
+            "lower": 0.9,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:state_8": {
+                "status": "passed",
+                "value": 0.999938
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "supply": {
+            "status": "passed",
+            "value": 3.65685e-06,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:supply": {
+                "status": "passed",
+                "value": 3.65685e-06
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "propagation_delay": {
+            "status": "passed",
+            "value": 1.62626e-11,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:delay_a1_fall_2": {
+                "status": "passed",
+                "value": 1.53725e-11
+              },
+              "nominal:delay_a2_rise_3": {
+                "status": "passed",
+                "value": 1.09448e-11
+              },
+              "nominal:delay_a2_fall_6": {
+                "status": "passed",
+                "value": 1.62626e-11
+              },
+              "nominal:delay_a1_rise_7": {
+                "status": "passed",
+                "value": 1.01104e-11
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "output_transition": {
+            "status": "passed",
+            "value": 1.81925e-11,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "nominal:transition_a1_fall_2": {
+                "status": "passed",
+                "value": 1.81925e-11
+              },
+              "nominal:transition_a2_rise_3": {
+                "status": "passed",
+                "value": 1.18142e-11
+              },
+              "nominal:transition_a2_fall_6": {
+                "status": "passed",
+                "value": 1.81919e-11
+              },
+              "nominal:transition_a1_rise_7": {
+                "status": "passed",
+                "value": 1.06814e-11
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-2",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 68
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 4597,
+              "tool.log": 63435,
+              "report.db": 28189,
+              "complete.txt": 9,
+              "runner": 15372,
+              "configuration": 3531
+            },
+            "lvs": {
+              "console": 0,
+              "result.json": 684,
+              "tool.log": 8781,
+              "report.db": 5697,
+              "complete.txt": 9,
+              "extracted.spice": 691,
+              "layer-map.json": 16,
+              "flat-candidate.gds": 3252,
+              "runner": 15372,
+              "configuration": 255,
+              "database": 5697,
+              "binding": 228
+            },
+            "geometry": {
+              "console": 0,
+              "result.json": 473,
+              "geometry_runner.py": 7599,
+              "klayout_runner.py": 15372,
+              "configuration": 1304
+            },
+            "parasitics": {
+              "port_aliases": 515,
+              "alias_helper": 2259,
+              "alias_console": 0,
+              "extraction.gds": 2980,
+              "preparation-check.json": 399,
+              "console": 1976,
+              "script": 2952,
+              "interface": 266,
+              "interface_checker": 4159,
+              "import_technology": 44928,
+              "interface_check": 214,
+              "extracted_netlist": 4418,
+              "extraction.ext": 2312,
+              "resistance.ext": 3923,
+              "feedback.tcl": 0,
+              "topology.spice": 895,
+              "netlist": 4418
+            },
+            "nominal": {
+              "parameters": 0,
+              "effective_startup": 18,
+              "console": 513,
+              "log": 3103,
+              "waveform": 435036
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    }
+  ],
+  "prior_plans": [],
+  "attempts": [],
+  "image": {
+    "status": "complete",
+    "width": 1932,
+    "height": 4096,
+    "top_cell": "NAND2_X1",
+    "bbox_um": [
+      0.0,
+      0.0,
+      0.7000000000000001,
+      1.6300000000000001
+    ],
+    "klayout_version": "0.30.13",
+    "oversampling": 2,
+    "layer_style": "KLayout default colors; all layers visible",
+    "layers": [
+      "1/0",
+      "2/0",
+      "3/0",
+      "4/0",
+      "5/0",
+      "9/0",
+      "10/0",
+      "11/0",
+      "11/1",
+      "11/2",
+      "12/0",
+      "13/0",
+      "13/1",
+      "13/2"
+    ],
+    "renderer_image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875"
+  }
+}
