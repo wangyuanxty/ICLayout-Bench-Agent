@@ -17,3 +17,7 @@ Thumbs.db
 
 # Local Claude Code overrides
 .claude/settings.local.json
+
+# Full evaluator/agent evidence trees downloaded from the remote worker
+# (large; the scored artifacts above are tracked instead)
+experiments/**/full-evidence/
