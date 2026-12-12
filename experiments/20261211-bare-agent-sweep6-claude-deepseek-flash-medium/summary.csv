@@ -1,0 +1,7 @@
+task,title,pdk,category,outcome,score,G,E,Q,area_value,area_target,failure,wall_s,input_tokens,output_tokens
+freepdk45.OpenRAM.cell_6t,Six-Transistor SRAM Bitcell,freepdk45,Logic & memory,pass,70.66548964158778,1.0,0.898850056731363,0.5555555555555556,0.99,0.55,,3209.589,7513505,509372
+gf180mcuD.Jianxun-OTA.ota_5t,Five-Transistor OTA with Bias and Dummies,gf180mcuD,Amplifiers & RF,error,,,,,,,dc_ff_1p: error,2145.525,11198370,294787
+gf180mcuD.analog-db.cmp_002_strongarm,StrongARM Dynamic Comparator,gf180mcuD,Mixed-signal,pass,42.869041556735986,1.0,0.5597516533586567,0.23005058812432852,434.687,100.0,,3514.543,12322024,444330
+gf180mcuD.analog-db.ldo_007_pmos,PMOS LDO with Feedforward Compensation,gf180mcuD,Power & references,pass,51.809605702926376,1.0,0.756567205751144,0.16637903890316283,240414.9,40000.0,,5008.852,27483964,604647
+sky130A.sky130_ef_ip__ccomp3v.ccomp3v,SKY130 Continuous Comparator with Complementary Input Load,sky130A,Mixed-signal,fail,0.0,0.0,,,,,fail,6890.5,36167420,608722
+ihp-sg13g2.analog-db.amp_023_fer_fd2s,Two-Stage Fully Differential OTA with RC Common-Mode Feedback,ihp-sg13g2,Amplifiers & RF,pass,43.84048978601341,1.0,0.7255605513183512,0.058436250039481,68450.662,4000.0,,2950.652,20444250,409483

@@ -1,0 +1,4833 @@
+{
+  "format": "participant-result",
+  "identity": {
+    "endpoint": null,
+    "image": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+    "benchmark": {
+      "version": "0.9.1",
+      "commit": "1f11ef9109a191ef121a2a6ac168eb86b7c4fd75"
+    },
+    "cli_version": "2.1.277 (Claude Code)",
+    "plan": [
+      {
+        "harness": "claude-code",
+        "harness_home": "/home/agent/claude-profile",
+        "model": "deepseek-flash",
+        "repetitions": 1,
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null,
+          "name": "core",
+          "split": "test",
+          "index_sha256": "9750ab6f6be48d706b375b9734e955aa56e2a681306791739f0e199b6a006386",
+          "local_files_only": false
+        },
+        "name": "bare6-medium",
+        "effort": "medium",
+        "resolved": {
+          "harness": "claude-code",
+          "model": "deepseek-flash",
+          "effort_requested": "medium",
+          "effort_resolved": "medium",
+          "effort_source": "experiment",
+          "provider_effective_effort": null,
+          "auth_method": "api"
+        },
+        "tasks": [
+          "ihp-sg13g2.analog-db.amp_023_fer_fd2s"
+        ]
+      }
+    ],
+    "inputs": {
+      "ihp-sg13g2.analog-db.amp_023_fer_fd2s": {
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null
+        },
+        "case_sha256": "ecf9008269dc18f3a3a5d07384e26b152b89c57f2fb2d9296a7cfbdce650c4d8",
+        "pdk_sha256": "1fb1fbbb8b52e9d240308e24b43563185f5ee27f76567d8114f86988d89de1f3",
+        "pdk_files_sha256": {},
+        "inputs": {
+          "description": "e91e6da40cee799d04bafe195fda01377ba7eedfe5a02df28caed22af564c88c",
+          "netlist": "4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+          "performance": "f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+          "simulation": "8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+          "performance_85c": "99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+          "ngspice_startup": "290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+          "constraints": "bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+          "evaluation": "9ecc973801822cf4ae844afad254b973786498cc1eb3c52afe3a567e951c0071"
+        }
+      }
+    }
+  },
+  "state": "finished",
+  "summary": {
+    "name": "bare6-medium",
+    "harness": "claude-code",
+    "model": "deepseek-flash",
+    "effort_requested": "medium",
+    "effort_resolved": "medium",
+    "effort_source": "experiment",
+    "provider_effective_effort": null,
+    "auth_method": "api",
+    "failure": null,
+    "state": "finished",
+    "session_id": "a03ee56338ad423fbc8b18850fc22557",
+    "outcome": "pass",
+    "score": 43.84048978601341,
+    "task_success": true,
+    "evaluation_mode": "self_run",
+    "harness_error": null,
+    "result": "result.json",
+    "repetition": 1,
+    "directory": "ihp-sg13g2.analog-db.amp_023_fer_fd2s/20261212-112952-490394",
+    "task": "ihp-sg13g2.analog-db.amp_023_fer_fd2s"
+  },
+  "files": [
+    "final.gds",
+    "evaluation/plan.json",
+    "evaluation/inputs/0292ddb4abc41b8ae2859dc9c0c68565bc7d932b60ff1505e8032a6c084e9121",
+    "evaluation/inputs/bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+    "evaluation/inputs/4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+    "evaluation/inputs/290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+    "evaluation/inputs/f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+    "evaluation/inputs/99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+    "evaluation/inputs/8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+    "evaluation/inputs/9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a",
+    "evaluation/artifact-console",
+    "evaluation/artifact-result.json",
+    "evaluation/artifact-runner",
+    "evaluation/artifact-configuration",
+    "evaluation/drc-support_manifest",
+    "evaluation/drc-result.json",
+    "evaluation/drc-tool.log",
+    "evaluation/drc-report.db",
+    "evaluation/drc-complete.txt",
+    "evaluation/drc-report-1.db",
+    "evaluation/drc-tool-1.log",
+    "evaluation/drc-configuration",
+    "evaluation/lvs-database",
+    "evaluation/lvs-binding",
+    "evaluation/lvs-result.json",
+    "evaluation/lvs-tool.log",
+    "evaluation/lvs-extracted.spice",
+    "evaluation/lvs-layer-map.json",
+    "evaluation/lvs-configuration",
+    "evaluation/geometry-result.json",
+    "evaluation/geometry-geometry_runner.py",
+    "evaluation/geometry-configuration",
+    "evaluation/parasitics-netlist",
+    "evaluation/parasitics-support_manifest",
+    "evaluation/parasitics-port_aliases",
+    "evaluation/parasitics-alias_helper",
+    "evaluation/parasitics-extraction.gds",
+    "evaluation/parasitics-preparation-check.json",
+    "evaluation/parasitics-console",
+    "evaluation/parasitics-script",
+    "evaluation/parasitics-interface",
+    "evaluation/parasitics-interface_checker",
+    "evaluation/parasitics-interface_check",
+    "evaluation/parasitics-extraction.ext",
+    "evaluation/parasitics-resistance.ext",
+    "evaluation/parasitics-topology.spice",
+    "evaluation/condition_0-cm",
+    "evaluation/condition_0-dm",
+    "evaluation/condition_0-op",
+    "evaluation/condition_0-transient",
+    "evaluation/condition_0-parameters",
+    "evaluation/condition_0-support_manifest",
+    "evaluation/condition_0-effective_startup",
+    "evaluation/condition_0-console",
+    "evaluation/condition_0-log",
+    "evaluation/condition_1-transient",
+    "evaluation/condition_1-parameters",
+    "evaluation/condition_1-log",
+    "evaluation/condition_2-cm",
+    "evaluation/condition_2-dm",
+    "evaluation/condition_2-transient",
+    "evaluation/condition_2-parameters",
+    "evaluation/condition_2-log",
+    "evaluation/condition_3-transient",
+    "evaluation/condition_3-parameters",
+    "evaluation/condition_3-log",
+    "evaluation/condition_4-cm",
+    "evaluation/condition_4-dm",
+    "evaluation/condition_4-transient",
+    "evaluation/condition_4-parameters",
+    "evaluation/condition_4-log",
+    "evaluation/condition_5-transient",
+    "evaluation/condition_5-parameters",
+    "evaluation/condition_5-log",
+    "evaluation/condition_85c_0-cm",
+    "evaluation/condition_85c_0-dm",
+    "evaluation/condition_85c_0-op",
+    "evaluation/condition_85c_0-transient",
+    "evaluation/condition_85c_0-log",
+    "evaluation/condition_85c_1-transient",
+    "evaluation/condition_85c_1-log",
+    "evaluation/condition_85c_2-cm",
+    "evaluation/condition_85c_2-dm",
+    "evaluation/condition_85c_2-op",
+    "evaluation/condition_85c_2-transient",
+    "evaluation/condition_85c_2-log",
+    "evaluation/condition_85c_3-transient",
+    "evaluation/condition_85c_3-log",
+    "evaluation/condition_85c_4-cm",
+    "evaluation/condition_85c_4-dm",
+    "evaluation/condition_85c_4-transient",
+    "evaluation/condition_85c_4-log",
+    "evaluation/condition_85c_5-transient",
+    "evaluation/condition_85c_5-log",
+    "evaluation/report.json",
+    "agent.jsonl",
+    "native/claude/debug/54782e162cb44c58a94e6b69bd574132.log",
+    "native/claude/projects/-home-agent-experiments-20261211-bare-agent-sweep6-claude-deepseek-flash-medium-ihp-sg13g2-analog-db-amp-023-fer-fd2s-20261212-112952-490394--runtime-participant--private-workspace/67c210ae-bc3d-4825-993e-7f3696f1a300.jsonl",
+    "native/native/isolation.json",
+    "evaluation/events.jsonl",
+    "checks/check-1/candidate.gds",
+    "checks/check-1/report.json",
+    "checks/check-1/participant-report.json",
+    "checks/check-1/evaluation/plan.json",
+    "checks/check-1/evaluation/inputs/376972f0c886c903d7e1e00eec1dffa055568e55f313097f2b652bcaeb300363",
+    "checks/check-1/evaluation/inputs/bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+    "checks/check-1/evaluation/inputs/4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+    "checks/check-1/evaluation/inputs/290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+    "checks/check-1/evaluation/inputs/f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+    "checks/check-1/evaluation/inputs/99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+    "checks/check-1/evaluation/inputs/8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+    "checks/check-1/evaluation/inputs/9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a",
+    "checks/check-1/evaluation/artifact-console",
+    "checks/check-1/evaluation/artifact-result.json",
+    "checks/check-1/evaluation/artifact-runner",
+    "checks/check-1/evaluation/artifact-configuration",
+    "checks/check-1/evaluation/drc-support_manifest",
+    "checks/check-1/evaluation/drc-result.json",
+    "checks/check-1/evaluation/drc-tool.log",
+    "checks/check-1/evaluation/drc-report.db",
+    "checks/check-1/evaluation/drc-complete.txt",
+    "checks/check-1/evaluation/drc-report-1.db",
+    "checks/check-1/evaluation/drc-tool-1.log",
+    "checks/check-1/evaluation/drc-configuration",
+    "checks/check-1/evaluation/lvs-result.json",
+    "checks/check-1/evaluation/lvs-tool.log",
+    "checks/check-1/evaluation/lvs-report.db",
+    "checks/check-1/evaluation/lvs-extracted.spice",
+    "checks/check-1/evaluation/lvs-layer-map.json",
+    "checks/check-1/evaluation/lvs-configuration",
+    "checks/check-1/evaluation/report.json",
+    "checks/check-2/candidate.gds",
+    "checks/check-2/report.json",
+    "checks/check-2/participant-report.json",
+    "checks/check-2/evaluation/plan.json",
+    "checks/check-2/evaluation/inputs/0292ddb4abc41b8ae2859dc9c0c68565bc7d932b60ff1505e8032a6c084e9121",
+    "checks/check-2/evaluation/inputs/bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+    "checks/check-2/evaluation/inputs/4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+    "checks/check-2/evaluation/inputs/290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+    "checks/check-2/evaluation/inputs/f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+    "checks/check-2/evaluation/inputs/99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+    "checks/check-2/evaluation/inputs/8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+    "checks/check-2/evaluation/inputs/9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a",
+    "checks/check-2/evaluation/artifact-console",
+    "checks/check-2/evaluation/artifact-result.json",
+    "checks/check-2/evaluation/artifact-runner",
+    "checks/check-2/evaluation/artifact-configuration",
+    "checks/check-2/evaluation/drc-support_manifest",
+    "checks/check-2/evaluation/drc-result.json",
+    "checks/check-2/evaluation/drc-complete.txt",
+    "checks/check-2/evaluation/drc-configuration",
+    "checks/check-2/evaluation/lvs-database",
+    "checks/check-2/evaluation/lvs-binding",
+    "checks/check-2/evaluation/lvs-result.json",
+    "checks/check-2/evaluation/lvs-extracted.spice",
+    "checks/check-2/evaluation/lvs-layer-map.json",
+    "checks/check-2/evaluation/lvs-configuration",
+    "checks/check-2/evaluation/geometry-result.json",
+    "checks/check-2/evaluation/geometry-geometry_runner.py",
+    "checks/check-2/evaluation/geometry-configuration",
+    "checks/check-2/evaluation/parasitics-netlist",
+    "checks/check-2/evaluation/parasitics-support_manifest",
+    "checks/check-2/evaluation/parasitics-port_aliases",
+    "checks/check-2/evaluation/parasitics-alias_helper",
+    "checks/check-2/evaluation/parasitics-extraction.gds",
+    "checks/check-2/evaluation/parasitics-preparation-check.json",
+    "checks/check-2/evaluation/parasitics-script",
+    "checks/check-2/evaluation/parasitics-interface",
+    "checks/check-2/evaluation/parasitics-interface_checker",
+    "checks/check-2/evaluation/parasitics-interface_check",
+    "checks/check-2/evaluation/parasitics-extraction.ext",
+    "checks/check-2/evaluation/parasitics-resistance.ext",
+    "checks/check-2/evaluation/parasitics-topology.spice",
+    "checks/check-2/evaluation/condition_0-cm",
+    "checks/check-2/evaluation/condition_0-dm",
+    "checks/check-2/evaluation/condition_0-op",
+    "checks/check-2/evaluation/condition_0-transient",
+    "checks/check-2/evaluation/condition_0-parameters",
+    "checks/check-2/evaluation/condition_0-support_manifest",
+    "checks/check-2/evaluation/condition_0-effective_startup",
+    "checks/check-2/evaluation/condition_0-log",
+    "checks/check-2/evaluation/condition_1-dm",
+    "checks/check-2/evaluation/condition_1-transient",
+    "checks/check-2/evaluation/condition_1-parameters",
+    "checks/check-2/evaluation/condition_1-log",
+    "checks/check-2/evaluation/condition_2-cm",
+    "checks/check-2/evaluation/condition_2-dm",
+    "checks/check-2/evaluation/condition_2-transient",
+    "checks/check-2/evaluation/condition_2-parameters",
+    "checks/check-2/evaluation/condition_2-log",
+    "checks/check-2/evaluation/condition_3-transient",
+    "checks/check-2/evaluation/condition_3-parameters",
+    "checks/check-2/evaluation/condition_3-log",
+    "checks/check-2/evaluation/condition_4-cm",
+    "checks/check-2/evaluation/condition_4-dm",
+    "checks/check-2/evaluation/condition_4-transient",
+    "checks/check-2/evaluation/condition_4-parameters",
+    "checks/check-2/evaluation/condition_4-log",
+    "checks/check-2/evaluation/condition_5-dm",
+    "checks/check-2/evaluation/condition_5-transient",
+    "checks/check-2/evaluation/condition_5-parameters",
+    "checks/check-2/evaluation/condition_5-log",
+    "checks/check-2/evaluation/condition_85c_0-cm",
+    "checks/check-2/evaluation/condition_85c_0-dm",
+    "checks/check-2/evaluation/condition_85c_0-op",
+    "checks/check-2/evaluation/condition_85c_0-transient",
+    "checks/check-2/evaluation/condition_85c_0-log",
+    "checks/check-2/evaluation/condition_85c_1-transient",
+    "checks/check-2/evaluation/condition_85c_1-log",
+    "checks/check-2/evaluation/condition_85c_2-cm",
+    "checks/check-2/evaluation/condition_85c_2-dm",
+    "checks/check-2/evaluation/condition_85c_2-op",
+    "checks/check-2/evaluation/condition_85c_2-transient",
+    "checks/check-2/evaluation/condition_85c_2-log",
+    "checks/check-2/evaluation/condition_85c_3-transient",
+    "checks/check-2/evaluation/condition_85c_3-log",
+    "checks/check-2/evaluation/condition_85c_4-cm",
+    "checks/check-2/evaluation/condition_85c_4-dm",
+    "checks/check-2/evaluation/condition_85c_4-transient",
+    "checks/check-2/evaluation/condition_85c_4-log",
+    "checks/check-2/evaluation/condition_85c_5-transient",
+    "checks/check-2/evaluation/condition_85c_5-log",
+    "checks/check-2/evaluation/report.json",
+    "worker-events.jsonl",
+    "service-http.jsonl",
+    "service-lifecycle.jsonl",
+    "service-launch.jsonl",
+    "layout.png"
+  ],
+  "evaluation": {
+    "budget": {
+      "command_remaining_seconds": 0,
+      "evaluation_remaining_seconds": 0,
+      "message": "Session complete.",
+      "overrun_seconds": 0,
+      "phase": "complete",
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 5400.0
+      },
+      "remaining_seconds": 0,
+      "settlement_remaining_seconds": 0,
+      "solve_remaining_seconds": 0
+    },
+    "condition": {
+      "configuration_sha256": "2cd7c76fbfb49ae4610cdc9bed7f81172ed7a1c8ea3966260815a70cd29e3afa",
+      "harness_id": "iclayout-claude-code",
+      "harness_kind": "agent",
+      "harness_version": "1",
+      "model": "deepseek-flash",
+      "prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostics": {
+      "completed": 2,
+      "elapsed_seconds": 65.39359291199071,
+      "requests": 2
+    },
+    "evaluation_mode": "self_run",
+    "evidence": [],
+    "failure_category": null,
+    "failure_reason": null,
+    "failure_scope": "session",
+    "limits": {
+      "checkpoint": {
+        "compression_level": 1,
+        "idle_seconds": 60,
+        "total_seconds": 300
+      },
+      "cpus": null,
+      "max_candidate_bytes": 10485760,
+      "max_command_seconds": null,
+      "max_file_bytes": 4194304,
+      "max_log_bytes": 4194304,
+      "max_response_bytes": 8388608,
+      "memory_mb": null,
+      "opinion_requests": 0,
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 5400.0
+      },
+      "pids": null,
+      "wall_seconds": 5400.0,
+      "workspace_mb": 2048
+    },
+    "metrics": {
+      "bias_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:bias_v",
+          "source_condition_1:bias_v",
+          "source_condition_2:bias_v",
+          "source_condition_3:bias_v",
+          "source_condition_4:bias_v",
+          "source_condition_5:bias_v"
+        ],
+        "category": "performance",
+        "dimension": "bias",
+        "direction": "target",
+        "lower": 0.0,
+        "normalization": "target",
+        "observations": {
+          "condition_0:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          },
+          "condition_1:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          },
+          "condition_2:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          },
+          "condition_3:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          },
+          "condition_4:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          },
+          "condition_5:bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.2,
+        "status": "passed",
+        "unit": "V",
+        "upper": 1.2,
+        "value": 0.3947826136596
+      },
+      "cm_dm_coupling_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_dm_coupling_v",
+          "source_condition_1:cm_dm_coupling_v",
+          "source_condition_2:cm_dm_coupling_v",
+          "source_condition_3:cm_dm_coupling_v",
+          "source_condition_4:cm_dm_coupling_v",
+          "source_condition_5:cm_dm_coupling_v",
+          "source_condition_85c_0:cm_dm_coupling_v",
+          "source_condition_85c_1:cm_dm_coupling_v",
+          "source_condition_85c_2:cm_dm_coupling_v",
+          "source_condition_85c_3:cm_dm_coupling_v",
+          "source_condition_85c_4:cm_dm_coupling_v",
+          "source_condition_85c_5:cm_dm_coupling_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.63442e-06
+          },
+          "condition_1:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 7.97816e-06
+          },
+          "condition_2:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.63422e-06
+          },
+          "condition_3:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 7.97816e-06
+          },
+          "condition_4:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.634e-06
+          },
+          "condition_5:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 7.97816e-06
+          },
+          "condition_85c_0:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.72724e-06
+          },
+          "condition_85c_1:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 8.77742e-06
+          },
+          "condition_85c_2:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.72587e-06
+          },
+          "condition_85c_3:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 8.77755e-06
+          },
+          "condition_85c_4:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 3.72566e-06
+          },
+          "condition_85c_5:cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 8.77773e-06
+          }
+        },
+        "quality_target": 1e-06,
+        "quality_target_rationale": "Aim for no more than 1 uV differential coupling from the declared common-mode disturbance.",
+        "scale": 1e-07,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 8.77773e-06
+      },
+      "cm_down_recovery_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_down_recovery_v",
+          "source_condition_1:cm_down_recovery_v",
+          "source_condition_2:cm_down_recovery_v",
+          "source_condition_3:cm_down_recovery_v",
+          "source_condition_4:cm_down_recovery_v",
+          "source_condition_5:cm_down_recovery_v",
+          "source_condition_85c_0:cm_down_recovery_v",
+          "source_condition_85c_1:cm_down_recovery_v",
+          "source_condition_85c_2:cm_down_recovery_v",
+          "source_condition_85c_3:cm_down_recovery_v",
+          "source_condition_85c_4:cm_down_recovery_v",
+          "source_condition_85c_5:cm_down_recovery_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 6.01555e-09
+          },
+          "condition_1:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 6.05165e-09
+          },
+          "condition_2:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 4.21789e-09
+          },
+          "condition_3:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 4.24346e-09
+          },
+          "condition_4:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 1.27803e-09
+          },
+          "condition_5:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 1.28766e-09
+          },
+          "condition_85c_0:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 3.65276e-08
+          },
+          "condition_85c_1:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 3.66358e-08
+          },
+          "condition_85c_2:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 1.0925e-08
+          },
+          "condition_85c_3:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 1.09218e-08
+          },
+          "condition_85c_4:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 7.56714e-09
+          },
+          "condition_85c_5:cm_down_recovery_v": {
+            "status": "passed",
+            "value": 7.62223e-09
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 0.0001,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 3.66358e-08
+      },
+      "cm_gain_vv": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_gain_vv",
+          "source_condition_1:cm_gain_vv",
+          "source_condition_2:cm_gain_vv",
+          "source_condition_3:cm_gain_vv",
+          "source_condition_4:cm_gain_vv",
+          "source_condition_5:cm_gain_vv",
+          "source_condition_85c_0:cm_gain_vv",
+          "source_condition_85c_1:cm_gain_vv",
+          "source_condition_85c_2:cm_gain_vv",
+          "source_condition_85c_3:cm_gain_vv",
+          "source_condition_85c_4:cm_gain_vv",
+          "source_condition_85c_5:cm_gain_vv"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "target",
+        "lower": null,
+        "normalization": "target",
+        "observations": {
+          "condition_0:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_1:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_2:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_3:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_4:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_5:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.05437
+          },
+          "condition_85c_0:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          },
+          "condition_85c_1:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          },
+          "condition_85c_2:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          },
+          "condition_85c_3:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          },
+          "condition_85c_4:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          },
+          "condition_85c_5:cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.0,
+        "status": "passed",
+        "unit": "V/V",
+        "upper": null,
+        "value": 1.12537
+      },
+      "cm_high_v": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "condition_0:cm_high_v": {
+            "status": "passed",
+            "value": 0.786664
+          },
+          "condition_1:cm_high_v": {
+            "status": "passed",
+            "value": 0.786669
+          },
+          "condition_2:cm_high_v": {
+            "status": "passed",
+            "value": 0.786664
+          },
+          "condition_3:cm_high_v": {
+            "status": "passed",
+            "value": 0.786669
+          },
+          "condition_4:cm_high_v": {
+            "status": "passed",
+            "value": 0.786664
+          },
+          "condition_5:cm_high_v": {
+            "status": "passed",
+            "value": 0.786669
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.786669
+      },
+      "cm_kick_peak_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_kick_peak_v",
+          "source_condition_1:cm_kick_peak_v",
+          "source_condition_2:cm_kick_peak_v",
+          "source_condition_3:cm_kick_peak_v",
+          "source_condition_4:cm_kick_peak_v",
+          "source_condition_5:cm_kick_peak_v",
+          "source_condition_85c_0:cm_kick_peak_v",
+          "source_condition_85c_1:cm_kick_peak_v",
+          "source_condition_85c_2:cm_kick_peak_v",
+          "source_condition_85c_3:cm_kick_peak_v",
+          "source_condition_85c_4:cm_kick_peak_v",
+          "source_condition_85c_5:cm_kick_peak_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0346334
+          },
+          "condition_1:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0550088
+          },
+          "condition_2:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.032257
+          },
+          "condition_3:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0526291
+          },
+          "condition_4:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0299157
+          },
+          "condition_5:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0521642
+          },
+          "condition_85c_0:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.040344
+          },
+          "condition_85c_1:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0643524
+          },
+          "condition_85c_2:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0376407
+          },
+          "condition_85c_3:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0622948
+          },
+          "condition_85c_4:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0352414
+          },
+          "condition_85c_5:cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0616009
+          }
+        },
+        "quality_target": 0.05,
+        "quality_target_rationale": "Aim for at most 50 mV peak common-mode excursion after the declared common-mode kick.",
+        "scale": 0.005,
+        "status": "passed",
+        "unit": "V",
+        "upper": 1.2,
+        "value": 0.0643524
+      },
+      "cm_kick_recovery_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_kick_recovery_v",
+          "source_condition_1:cm_kick_recovery_v",
+          "source_condition_2:cm_kick_recovery_v",
+          "source_condition_3:cm_kick_recovery_v",
+          "source_condition_4:cm_kick_recovery_v",
+          "source_condition_5:cm_kick_recovery_v",
+          "source_condition_85c_0:cm_kick_recovery_v",
+          "source_condition_85c_1:cm_kick_recovery_v",
+          "source_condition_85c_2:cm_kick_recovery_v",
+          "source_condition_85c_3:cm_kick_recovery_v",
+          "source_condition_85c_4:cm_kick_recovery_v",
+          "source_condition_85c_5:cm_kick_recovery_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 1.92306e-08
+          },
+          "condition_1:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 2.51552e-08
+          },
+          "condition_2:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 8.93975e-09
+          },
+          "condition_3:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 1.19022e-08
+          },
+          "condition_4:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 1.34395e-09
+          },
+          "condition_5:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 2.07085e-09
+          },
+          "condition_85c_0:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 1.41327e-08
+          },
+          "condition_85c_1:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 2.17974e-08
+          },
+          "condition_85c_2:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 2.11375e-08
+          },
+          "condition_85c_3:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 3.35819e-08
+          },
+          "condition_85c_4:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 1.79254e-08
+          },
+          "condition_85c_5:cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 3.76038e-08
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 0.0001,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 3.76038e-08
+      },
+      "cm_peak_vv": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_peak_vv",
+          "source_condition_1:cm_peak_vv",
+          "source_condition_2:cm_peak_vv",
+          "source_condition_3:cm_peak_vv",
+          "source_condition_4:cm_peak_vv",
+          "source_condition_5:cm_peak_vv",
+          "source_condition_85c_0:cm_peak_vv",
+          "source_condition_85c_1:cm_peak_vv",
+          "source_condition_85c_2:cm_peak_vv",
+          "source_condition_85c_3:cm_peak_vv",
+          "source_condition_85c_4:cm_peak_vv",
+          "source_condition_85c_5:cm_peak_vv"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "target",
+        "lower": null,
+        "normalization": "target",
+        "observations": {
+          "condition_0:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.7219
+          },
+          "condition_1:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.7219
+          },
+          "condition_2:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.78132
+          },
+          "condition_3:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.78132
+          },
+          "condition_4:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.8707
+          },
+          "condition_5:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.8707
+          },
+          "condition_85c_0:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.76768
+          },
+          "condition_85c_1:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.76768
+          },
+          "condition_85c_2:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.84557
+          },
+          "condition_85c_3:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.84557
+          },
+          "condition_85c_4:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.96426
+          },
+          "condition_85c_5:cm_peak_vv": {
+            "status": "passed",
+            "value": 1.96426
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.0,
+        "status": "passed",
+        "unit": "V/V",
+        "upper": null,
+        "value": 1.96426
+      },
+      "cm_static_error_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_static_error_v",
+          "source_condition_1:cm_static_error_v",
+          "source_condition_2:cm_static_error_v",
+          "source_condition_3:cm_static_error_v",
+          "source_condition_4:cm_static_error_v",
+          "source_condition_5:cm_static_error_v",
+          "source_condition_85c_0:cm_static_error_v",
+          "source_condition_85c_1:cm_static_error_v",
+          "source_condition_85c_2:cm_static_error_v",
+          "source_condition_85c_3:cm_static_error_v",
+          "source_condition_85c_4:cm_static_error_v",
+          "source_condition_85c_5:cm_static_error_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_1:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_2:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_3:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_4:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_5:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212
+          },
+          "condition_85c_0:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          },
+          "condition_85c_1:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          },
+          "condition_85c_2:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          },
+          "condition_85c_3:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          },
+          "condition_85c_4:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          },
+          "condition_85c_5:cm_static_error_v": {
+            "status": "passed",
+            "value": 0.005945211053865
+          }
+        },
+        "quality_target": 0.05,
+        "quality_target_rationale": "Aim for at most 50 mV worst static common-mode error under the declared common-mode command conditions.",
+        "scale": 0.005,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.01641890513212
+      },
+      "cm_up_recovery_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:cm_up_recovery_v",
+          "source_condition_1:cm_up_recovery_v",
+          "source_condition_2:cm_up_recovery_v",
+          "source_condition_3:cm_up_recovery_v",
+          "source_condition_4:cm_up_recovery_v",
+          "source_condition_5:cm_up_recovery_v",
+          "source_condition_85c_0:cm_up_recovery_v",
+          "source_condition_85c_1:cm_up_recovery_v",
+          "source_condition_85c_2:cm_up_recovery_v",
+          "source_condition_85c_3:cm_up_recovery_v",
+          "source_condition_85c_4:cm_up_recovery_v",
+          "source_condition_85c_5:cm_up_recovery_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 8.31067e-09
+          },
+          "condition_1:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 8.37781e-09
+          },
+          "condition_2:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.07409e-09
+          },
+          "condition_3:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.1197e-09
+          },
+          "condition_4:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 2.0358e-09
+          },
+          "condition_5:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 2.05323e-09
+          },
+          "condition_85c_0:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.00541e-07
+          },
+          "condition_85c_1:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.03249e-07
+          },
+          "condition_85c_2:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.18343e-07
+          },
+          "condition_85c_3:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.21062e-07
+          },
+          "condition_85c_4:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 3.35392e-07
+          },
+          "condition_85c_5:cm_up_recovery_v": {
+            "status": "passed",
+            "value": 3.38178e-07
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 0.0001,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 6.21062e-07
+      },
+      "dm_cm_error_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:dm_cm_error_v",
+          "source_condition_1:dm_cm_error_v",
+          "source_condition_2:dm_cm_error_v",
+          "source_condition_3:dm_cm_error_v",
+          "source_condition_4:dm_cm_error_v",
+          "source_condition_5:dm_cm_error_v",
+          "source_condition_85c_0:dm_cm_error_v",
+          "source_condition_85c_1:dm_cm_error_v",
+          "source_condition_85c_2:dm_cm_error_v",
+          "source_condition_85c_3:dm_cm_error_v",
+          "source_condition_85c_4:dm_cm_error_v",
+          "source_condition_85c_5:dm_cm_error_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.000208044
+          },
+          "condition_1:dm_cm_error_v": {
+            "status": "passed",
+            "value": 5.7857e-05
+          },
+          "condition_2:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.000208044
+          },
+          "condition_3:dm_cm_error_v": {
+            "status": "passed",
+            "value": 5.7857e-05
+          },
+          "condition_4:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.000208044
+          },
+          "condition_5:dm_cm_error_v": {
+            "status": "passed",
+            "value": 5.7857e-05
+          },
+          "condition_85c_0:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.00026457
+          },
+          "condition_85c_1:dm_cm_error_v": {
+            "status": "passed",
+            "value": 9.62781e-05
+          },
+          "condition_85c_2:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.00026457
+          },
+          "condition_85c_3:dm_cm_error_v": {
+            "status": "passed",
+            "value": 9.62789e-05
+          },
+          "condition_85c_4:dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.000264572
+          },
+          "condition_85c_5:dm_cm_error_v": {
+            "status": "passed",
+            "value": 9.6278e-05
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-06,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.000264572
+      },
+      "dm_down_error_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:dm_down_error_v",
+          "source_condition_1:dm_down_error_v",
+          "source_condition_2:dm_down_error_v",
+          "source_condition_3:dm_down_error_v",
+          "source_condition_4:dm_down_error_v",
+          "source_condition_5:dm_down_error_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          },
+          "condition_1:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          },
+          "condition_2:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          },
+          "condition_3:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          },
+          "condition_4:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          },
+          "condition_5:dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05
+          }
+        },
+        "quality_target": 0.0001,
+        "quality_target_rationale": "Aim for at most 100 uV differential error after the declared return step.",
+        "scale": 1e-05,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 7.4382e-05
+      },
+      "dm_gain_db": {
+        "aggregation": "min",
+        "baseline": [
+          "source_condition_0:dm_gain_db",
+          "source_condition_1:dm_gain_db",
+          "source_condition_2:dm_gain_db",
+          "source_condition_3:dm_gain_db",
+          "source_condition_4:dm_gain_db",
+          "source_condition_5:dm_gain_db"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "maximize",
+        "lower": null,
+        "normalization": "db20",
+        "observations": {
+          "condition_0:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          },
+          "condition_1:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          },
+          "condition_2:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          },
+          "condition_3:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          },
+          "condition_4:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          },
+          "condition_5:dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "dB",
+        "upper": null,
+        "value": 57.7004
+      },
+      "dm_high_v": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "maximize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "condition_0:dm_high_v": {
+            "status": "passed",
+            "value": 0.0997952
+          },
+          "condition_1:dm_high_v": {
+            "status": "passed",
+            "value": -0.0999439
+          },
+          "condition_2:dm_high_v": {
+            "status": "passed",
+            "value": 0.0997952
+          },
+          "condition_3:dm_high_v": {
+            "status": "passed",
+            "value": -0.0999439
+          },
+          "condition_4:dm_high_v": {
+            "status": "passed",
+            "value": 0.0997952
+          },
+          "condition_5:dm_high_v": {
+            "status": "passed",
+            "value": -0.0999439
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.0997952
+      },
+      "dm_peak_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:dm_peak_v",
+          "source_condition_1:dm_peak_v",
+          "source_condition_2:dm_peak_v",
+          "source_condition_3:dm_peak_v",
+          "source_condition_4:dm_peak_v",
+          "source_condition_5:dm_peak_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "target",
+        "lower": 0.0,
+        "normalization": "target",
+        "observations": {
+          "condition_0:dm_peak_v": {
+            "status": "passed",
+            "value": 0.0999523
+          },
+          "condition_1:dm_peak_v": {
+            "status": "passed",
+            "value": 0.10039
+          },
+          "condition_2:dm_peak_v": {
+            "status": "passed",
+            "value": 0.100035
+          },
+          "condition_3:dm_peak_v": {
+            "status": "passed",
+            "value": 0.100691
+          },
+          "condition_4:dm_peak_v": {
+            "status": "passed",
+            "value": 0.101512
+          },
+          "condition_5:dm_peak_v": {
+            "status": "passed",
+            "value": 0.101828
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.2,
+        "status": "passed",
+        "unit": "V",
+        "upper": 1.2,
+        "value": 0.101828
+      },
+      "dm_up_error_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:dm_up_error_v",
+          "source_condition_1:dm_up_error_v",
+          "source_condition_2:dm_up_error_v",
+          "source_condition_3:dm_up_error_v",
+          "source_condition_4:dm_up_error_v",
+          "source_condition_5:dm_up_error_v"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "condition_0:dm_up_error_v": {
+            "status": "passed",
+            "value": 0.000204839
+          },
+          "condition_1:dm_up_error_v": {
+            "status": "passed",
+            "value": 5.6059e-05
+          },
+          "condition_2:dm_up_error_v": {
+            "status": "passed",
+            "value": 0.000204839
+          },
+          "condition_3:dm_up_error_v": {
+            "status": "passed",
+            "value": 5.6059e-05
+          },
+          "condition_4:dm_up_error_v": {
+            "status": "passed",
+            "value": 0.000204839
+          },
+          "condition_5:dm_up_error_v": {
+            "status": "passed",
+            "value": 5.6059e-05
+          }
+        },
+        "quality_target": 0.0001,
+        "quality_target_rationale": "Aim for at most 100 uV differential error in the declared positive-step recovery window.",
+        "scale": 1e-05,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": 0.000204839
+      },
+      "functional_area": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "physical",
+        "dimension": null,
+        "direction": "minimize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "geometry:area": {
+            "status": "passed",
+            "value": 68450.662
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "um2",
+        "upper": null,
+        "value": 68450.662
+      },
+      "mean_power_w": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:mean_power_w",
+          "source_condition_1:mean_power_w",
+          "source_condition_2:mean_power_w",
+          "source_condition_3:mean_power_w",
+          "source_condition_4:mean_power_w",
+          "source_condition_5:mean_power_w"
+        ],
+        "category": "performance",
+        "dimension": "supply",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "condition_0:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607355
+          },
+          "condition_1:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607393
+          },
+          "condition_2:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607356
+          },
+          "condition_3:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607394
+          },
+          "condition_4:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607357
+          },
+          "condition_5:mean_power_w": {
+            "status": "passed",
+            "value": 0.000607396
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-12,
+        "status": "passed",
+        "unit": "W",
+        "upper": null,
+        "value": 0.000607396
+      },
+      "output_cm_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:output_cm_v",
+          "source_condition_1:output_cm_v",
+          "source_condition_2:output_cm_v",
+          "source_condition_3:output_cm_v",
+          "source_condition_4:output_cm_v",
+          "source_condition_5:output_cm_v",
+          "source_condition_85c_0:output_cm_v",
+          "source_condition_85c_1:output_cm_v",
+          "source_condition_85c_2:output_cm_v",
+          "source_condition_85c_3:output_cm_v",
+          "source_condition_85c_4:output_cm_v",
+          "source_condition_85c_5:output_cm_v"
+        ],
+        "category": "performance",
+        "dimension": "bias",
+        "direction": "target",
+        "lower": 0.0,
+        "normalization": "target",
+        "observations": {
+          "condition_0:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_1:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_2:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_3:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_4:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_5:output_cm_v": {
+            "status": "passed",
+            "value": 0.7335810948679
+          },
+          "condition_85c_0:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          },
+          "condition_85c_1:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          },
+          "condition_85c_2:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          },
+          "condition_85c_3:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          },
+          "condition_85c_4:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          },
+          "condition_85c_5:output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.2,
+        "status": "passed",
+        "unit": "V",
+        "upper": 1.2,
+        "value": 0.7440547889461
+      },
+      "output_dm_v": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:output_dm_v",
+          "source_condition_1:output_dm_v",
+          "source_condition_2:output_dm_v",
+          "source_condition_3:output_dm_v",
+          "source_condition_4:output_dm_v",
+          "source_condition_5:output_dm_v"
+        ],
+        "category": "performance",
+        "dimension": "bias",
+        "direction": "target",
+        "lower": null,
+        "normalization": "target",
+        "observations": {
+          "condition_0:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          },
+          "condition_1:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          },
+          "condition_2:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          },
+          "condition_3:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          },
+          "condition_4:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          },
+          "condition_5:output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1.2,
+        "status": "passed",
+        "unit": "V",
+        "upper": null,
+        "value": -7.43820228483e-05
+      },
+      "phase_margin_deg": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:phase_margin_deg",
+          "source_condition_1:phase_margin_deg",
+          "source_condition_2:phase_margin_deg",
+          "source_condition_3:phase_margin_deg",
+          "source_condition_4:phase_margin_deg",
+          "source_condition_5:phase_margin_deg",
+          "source_condition_85c_0:phase_margin_deg",
+          "source_condition_85c_1:phase_margin_deg",
+          "source_condition_85c_2:phase_margin_deg",
+          "source_condition_85c_3:phase_margin_deg",
+          "source_condition_85c_4:phase_margin_deg",
+          "source_condition_85c_5:phase_margin_deg"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "target",
+        "lower": 0.0,
+        "normalization": "target",
+        "observations": {
+          "condition_0:phase_margin_deg": {
+            "status": "passed",
+            "value": 99.53442
+          },
+          "condition_1:phase_margin_deg": {
+            "status": "passed",
+            "value": 99.53442
+          },
+          "condition_2:phase_margin_deg": {
+            "status": "passed",
+            "value": 85.18292
+          },
+          "condition_3:phase_margin_deg": {
+            "status": "passed",
+            "value": 85.18292
+          },
+          "condition_4:phase_margin_deg": {
+            "status": "passed",
+            "value": 72.1906
+          },
+          "condition_5:phase_margin_deg": {
+            "status": "passed",
+            "value": 72.1906
+          },
+          "condition_85c_0:phase_margin_deg": {
+            "status": "passed",
+            "value": 94.42261
+          },
+          "condition_85c_1:phase_margin_deg": {
+            "status": "passed",
+            "value": 94.42261
+          },
+          "condition_85c_2:phase_margin_deg": {
+            "status": "passed",
+            "value": 80.48311
+          },
+          "condition_85c_3:phase_margin_deg": {
+            "status": "passed",
+            "value": 80.48311
+          },
+          "condition_85c_4:phase_margin_deg": {
+            "status": "passed",
+            "value": 68.0245
+          },
+          "condition_85c_5:phase_margin_deg": {
+            "status": "passed",
+            "value": 68.0245
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 10.0,
+        "status": "passed",
+        "unit": "deg",
+        "upper": 180.0,
+        "value": 99.53442
+      },
+      "power_w": {
+        "aggregation": "max",
+        "baseline": [
+          "source_condition_0:power_w",
+          "source_condition_1:power_w",
+          "source_condition_2:power_w",
+          "source_condition_3:power_w",
+          "source_condition_4:power_w",
+          "source_condition_5:power_w"
+        ],
+        "category": "performance",
+        "dimension": "supply",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "condition_0:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          },
+          "condition_1:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          },
+          "condition_2:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          },
+          "condition_3:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          },
+          "condition_4:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          },
+          "condition_5:power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-12,
+        "status": "passed",
+        "unit": "W",
+        "upper": null,
+        "value": 0.0006079088026795
+      },
+      "unity_hz": {
+        "aggregation": "min",
+        "baseline": [
+          "source_condition_0:unity_hz",
+          "source_condition_1:unity_hz",
+          "source_condition_2:unity_hz",
+          "source_condition_3:unity_hz",
+          "source_condition_4:unity_hz",
+          "source_condition_5:unity_hz"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "maximize",
+        "lower": 0.0,
+        "normalization": "ratio",
+        "observations": {
+          "condition_0:unity_hz": {
+            "status": "passed",
+            "value": 20469900.0
+          },
+          "condition_1:unity_hz": {
+            "status": "passed",
+            "value": 20469900.0
+          },
+          "condition_2:unity_hz": {
+            "status": "passed",
+            "value": 19293300.0
+          },
+          "condition_3:unity_hz": {
+            "status": "passed",
+            "value": 19293300.0
+          },
+          "condition_4:unity_hz": {
+            "status": "passed",
+            "value": 17317900.0
+          },
+          "condition_5:unity_hz": {
+            "status": "passed",
+            "value": 17317900.0
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "passed",
+        "unit": "Hz",
+        "upper": null,
+        "value": 17317900.0
+      }
+    },
+    "outcome": "pass",
+    "phase": "complete",
+    "protocol": "layout-http",
+    "provenance": {
+      "candidate": "server_observed",
+      "condition": "participant_reported",
+      "interaction": "server_observed",
+      "usage": "unknown"
+    },
+    "score": {
+      "area": {
+        "Q": 0.058436250039481,
+        "credited_quality": 0.058436250039481,
+        "metric": "functional_area",
+        "target": 4000.0,
+        "value": 68450.662
+      },
+      "components": {
+        "E": 0.7255605513183512,
+        "G": 1.0,
+        "Q": 0.058436250039481
+      },
+      "credited_metrics": {
+        "bias_v": 0.9933571742724803,
+        "cm_dm_coupling_v": 0.22049103353167504,
+        "cm_down_recovery_v": 0.9998174025530822,
+        "cm_gain_vv": 0.8898380494749957,
+        "cm_kick_peak_v": 0.8845828468127676,
+        "cm_kick_recovery_v": 0.9998134201774789,
+        "cm_peak_vv": 0.5729509840433151,
+        "cm_static_error_v": 1.0,
+        "cm_up_recovery_v": 0.9969195924689713,
+        "dm_cm_error_v": 0.5781423496863559,
+        "dm_down_error_v": 1.0,
+        "dm_gain_db": 0.6337310702209731,
+        "dm_peak_v": 0.9994719456553788,
+        "dm_up_error_v": 0.6772585804044465,
+        "mean_power_w": 0.9409311599887862,
+        "output_cm_v": 0.9800852231381418,
+        "output_dm_v": 0.9999380188230095,
+        "phase_margin_deg": 0.8220236578408721,
+        "power_w": 0.9409439094482541,
+        "unity_hz": 0.8319169948426585
+      },
+      "dimensions": {
+        "bias": null,
+        "response": 0.7255605513183512,
+        "supply": null
+      },
+      "maximum": 100,
+      "method": "layout",
+      "metrics": {
+        "bias_v": 0.9933571742724803,
+        "cm_dm_coupling_v": 0.22049103353167504,
+        "cm_down_recovery_v": 0.9998174025530822,
+        "cm_gain_vv": 0.8898380494749957,
+        "cm_kick_peak_v": 0.8845828468127676,
+        "cm_kick_recovery_v": 0.9998134201774789,
+        "cm_peak_vv": 0.5729509840433151,
+        "cm_static_error_v": 1.439434388778823,
+        "cm_up_recovery_v": 0.9969195924689713,
+        "dm_cm_error_v": 0.5781423496863559,
+        "dm_down_error_v": 1.1317920383574611,
+        "dm_gain_db": 0.6337310702209731,
+        "dm_peak_v": 0.9994719456553788,
+        "dm_up_error_v": 0.6772585804044465,
+        "mean_power_w": 0.9409311599887862,
+        "output_cm_v": 0.9800852231381418,
+        "output_dm_v": 0.9999380188230095,
+        "phase_margin_deg": 0.8220236578408721,
+        "power_w": 0.9409439094482541,
+        "unity_hz": 0.8319169948426585
+      },
+      "reference": 100,
+      "value": 43.84048978601341,
+      "weights": {
+        "bias_v": 0.0,
+        "cm_dm_coupling_v": 0.1,
+        "cm_down_recovery_v": 0.0,
+        "cm_gain_vv": 0.0,
+        "cm_kick_peak_v": 0.4,
+        "cm_kick_recovery_v": 0.0,
+        "cm_peak_vv": 0.0,
+        "cm_static_error_v": 0.0,
+        "cm_up_recovery_v": 0.0,
+        "dm_cm_error_v": 0.0,
+        "dm_down_error_v": 0.0,
+        "dm_gain_db": 0.0,
+        "dm_peak_v": 0.0,
+        "dm_up_error_v": 0.0,
+        "functional_area": 0.2,
+        "mean_power_w": 0.0,
+        "output_cm_v": 0.0,
+        "output_dm_v": 0.0,
+        "phase_margin_deg": 0.1,
+        "power_w": 0.0,
+        "unity_hz": 0.2
+      }
+    },
+    "session_id": "a03ee56338ad423fbc8b18850fc22557",
+    "state": "complete",
+    "submission": {
+      "accepted_at": "2026-12-12T07:06:38.034317+00:00",
+      "candidate_sha256": "0292ddb4abc41b8ae2859dc9c0c68565bc7d932b60ff1505e8032a6c084e9121",
+      "sequence": 1,
+      "size_bytes": 386684,
+      "submission_id": "1"
+    },
+    "task_id": "ihp-sg13g2.analog-db.amp_023_fer_fd2s",
+    "task_success": true,
+    "termination": "completed",
+    "tool_failures": {},
+    "tool_identity": {
+      "evaluator": {
+        "backends": {
+          "circuit.simulate": "19d49f8bcc1d258910573c03768307a8d2b188208bd85d0464e29f8f9e425a73",
+          "layout.artifact": "6a12f777f5df41b9ba4df6e532eb55e1a428b0ebd3635cc4f7f28cca682a4061",
+          "layout.drc": "1af04b1f735e14320a0cfc75ccea715150ed02afb7a77e6797224dff2a539712",
+          "layout.extract_rc": "fda032c3c4ddd863e40332bf07fc2c6f54102b1403abc7721d64a9fb18c54010",
+          "layout.geometry": "6f946e34e4898f441e3f706f4ffbc6bdbc14d94feed3e0bfad8fb289cbc0051f",
+          "layout.lvs": "06c43ec0564c6988ada119d658c1c4a9140574b21ad697121d6fe5e201d73ff9"
+        },
+        "format": "evaluator",
+        "implementation": {
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48"
+        },
+        "inputs": {
+          "input:constraints": "bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+          "input:description": "e91e6da40cee799d04bafe195fda01377ba7eedfe5a02df28caed22af564c88c",
+          "input:evaluation": "9ecc973801822cf4ae844afad254b973786498cc1eb3c52afe3a567e951c0071",
+          "input:netlist": "4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+          "input:ngspice_startup": "290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+          "input:performance": "f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+          "input:performance_85c": "99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+          "input:simulation": "8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+          "task": "9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a"
+        },
+        "plan_sha256": "9ecc973801822cf4ae844afad254b973786498cc1eb3c52afe3a567e951c0071",
+        "task_sha256": "ecf9008269dc18f3a3a5d07384e26b152b89c57f2fb2d9296a7cfbdce650c4d8"
+      },
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "public_revision": "sha256:a830377010261130a1d44137cdd66fd14849dde895c15c1ce1484cf72f7457bf",
+      "solver_resources": {
+        "manifest.json": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "pdk-environment.json": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "pdks/ihp-sg13g2": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/cap_cmomf.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/cap_cmomi.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/capacitors_mod.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/capacitors_mod_mismatch.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/capacitors_stat.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/cornerCAP.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/cornerMOSlv.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/cornerRES.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/resistors_mod.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/resistors_stat.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/sg13g2_moslv_mismatch.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/sg13g2_moslv_mod.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/sg13g2_moslv_mod_mismatch.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/sg13g2_moslv_parm.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/models/sg13g2_moslv_stat.lib": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/osdi/cap_cmomf.osdi": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/osdi/cap_cmomi.osdi": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/osdi/psp103.osdi": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/osdi/psp103_nqs.osdi": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/analog-res-models/osdi/r3_cmc.osdi": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/ihp-sg13g2.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/antenna.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_16_metal1.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_17_metaln.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_18_metalnfiller.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_19_via1.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_20_vian.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_21_topvia1.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_22_topmetal1.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_23_topmetal1filler.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_24_topvia2.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_25_topmetal2.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_26_topmetal2filler.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/5_27_passiv.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/6_10_sealring.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/6_11_mim.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/6_9_copperpillar.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/6_9_pad.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/6_9_solderbump.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/7_3_metalslits.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/beol/9_1_lbe.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/density.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_10_psd.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_14_cont.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_15_contbar.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_1_nwell.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_2_pwellblock.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_3_nbulay.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_5_activ.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_6_activfiller.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_7_thickgateox.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_8_gatpoly.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/5_9_gatpolyfiller.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/6_1_npnsubstratetie.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/6_7_schottkydiode.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/feol/7_2_latchup.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/forbidden/3_2_forbidden.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/geometry/3_1_offgrid.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/geometry/3_2_angle.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/layers_def.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/pin/7_4_pin.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/sg13g2_maximal.drc": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/sg13g2_tech_default.json": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/bjt_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/bjt_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/bjt_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_cmomf_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_cmomf_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_cmomi_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_cmomi_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/cap_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_bjt_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_classes.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_combiner.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_devices.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_isolbox_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_mim_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_mom_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_moscap_extractor.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_reader.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/custom_writer.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/devices_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/diode_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/diode_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/diode_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/esd_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/esd_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/esd_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/general_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/general_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/globals.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/ind_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/ind_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/ind_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/layers_definitions.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/mos_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/mos_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/mos_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/res_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/res_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/res_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/rfmos_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/rfmos_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/rfmos_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/sram_integration.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/tap_connections.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/tap_derivations.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/rule_decks/tap_extraction.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/klayout/ihp-sg13g2/libs.tech/klayout/tech/lvs/sg13g2.lvs": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/magic/magic/ihp-sg13g2-cifin.tech": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/magic/magic/ihp-sg13g2-cifout.tech": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/magic/magic/ihp-sg13g2-drc.tech": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/magic/magic/ihp-sg13g2-extract.tech": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f",
+        "support/magic/magic/ihp-sg13g2.tech": "de743c1961d86e4162273d28fafa3dc2894f06f1f2b5babb9563b96cb863d97f"
+      }
+    },
+    "usage": {
+      "cached_input_tokens": null,
+      "cost": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null
+    },
+    "task_sha256": "ecf9008269dc18f3a3a5d07384e26b152b89c57f2fb2d9296a7cfbdce650c4d8"
+  },
+  "top_cell": "amp_023_fer_fd2s",
+  "harness_stderr": "[claude-code:unrecognized_model] {\"model\":\"deepseek-flash\",\"query_source\":\"sdk\"}\n",
+  "execution": {
+    "error": null,
+    "failure": null,
+    "exit_code": 0,
+    "elapsed_seconds": 2950.652,
+    "final_receipt": {
+      "accepted_at": "2026-12-12T07:06:38.034317+00:00",
+      "sequence": 1,
+      "size_bytes": 386684,
+      "submission_id": "1"
+    }
+  },
+  "model_usage": {
+    "provenance": "participant_reported",
+    "aggregation": "sum_known",
+    "model": "deepseek-flash",
+    "requests": [
+      {
+        "id": "67c210ae-bc3d-4825-993e-7f3696f1a300:deepseek-flash",
+        "model": "deepseek-flash",
+        "input_tokens": 20444250,
+        "uncached_input_tokens": 1253722,
+        "cached_input_tokens": 19190528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 409483,
+        "reasoning_output_tokens": 313893,
+        "currency": "USD",
+        "source": "agent.jsonl:modelUsage",
+        "scope": "session",
+        "cost": null,
+        "cost_source": null
+      }
+    ],
+    "request_count": null,
+    "record_count": 1,
+    "tokens": {
+      "input_tokens": 20444250,
+      "uncached_input_tokens": 1253722,
+      "cached_input_tokens": 19190528,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 409483,
+      "reasoning_output_tokens": 313893
+    },
+    "api_seconds": 2602.825,
+    "wall_seconds": 2950.652,
+    "cost": null,
+    "currency": "USD",
+    "cost_source": null,
+    "pricing": null,
+    "coverage": {
+      "input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "uncached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cache_write_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "reasoning_output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "elapsed_seconds": {
+        "known": 0,
+        "missing": 1
+      },
+      "cost": {
+        "known": 0,
+        "missing": 1
+      }
+    }
+  },
+  "checks": [
+    {
+      "sequence": 1,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 284220,
+        "path": "checks/check-1/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a",
+          "input:description": "e91e6da40cee799d04bafe195fda01377ba7eedfe5a02df28caed22af564c88c",
+          "input:netlist": "4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+          "input:performance": "f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+          "input:simulation": "8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+          "input:performance_85c": "99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+          "input:ngspice_startup": "290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+          "input:constraints": "bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+          "input:evaluation": "9ecc973801822cf4ae844afad254b973786498cc1eb3c52afe3a567e951c0071"
+        },
+        "backends": {
+          "layout.artifact": "6a12f777f5df41b9ba4df6e532eb55e1a428b0ebd3635cc4f7f28cca682a4061",
+          "layout.drc": "1af04b1f735e14320a0cfc75ccea715150ed02afb7a77e6797224dff2a539712",
+          "layout.lvs": "06c43ec0564c6988ada119d658c1c4a9140574b21ad697121d6fe5e201d73ff9",
+          "layout.geometry": "6f946e34e4898f441e3f706f4ffbc6bdbc14d94feed3e0bfad8fb289cbc0051f",
+          "layout.extract_rc": "fda032c3c4ddd863e40332bf07fc2c6f54102b1403abc7721d64a9fb18c54010",
+          "circuit.simulate": "19d49f8bcc1d258910573c03768307a8d2b188208bd85d0464e29f8f9e425a73"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 10.446834143993328,
+      "outcome": "failed",
+      "physical_valid": false,
+      "specs_pass": null,
+      "task_success": false,
+      "report": {
+        "format": "json",
+        "bytes": 92577,
+        "path": "checks/check-1/report.json"
+      },
+      "report_id": "check-1",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "failed",
+            "reason": "ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/sg13g2_maximal.drc: Unexpected DRC violations found"
+          },
+          "lvs": {
+            "status": "failed",
+            "reason": "LVS circuit, device, parameter or connectivity mismatch"
+          },
+          "geometry": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, lvs"
+          },
+          "parasitics": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, geometry, lvs"
+          },
+          "condition_0": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_1": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_2": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_3": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_4": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_5": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_0": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_1": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_2": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_3": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_4": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "condition_85c_5": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "blocked",
+            "value": null,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: drc, lvs"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "output_cm_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:output_cm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "output_dm_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:output_dm_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "bias_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:bias_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "power_w": {
+            "status": "blocked",
+            "value": null,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_gain_db": {
+            "status": "blocked",
+            "value": null,
+            "unit": "dB",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_gain_db": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "unity_hz": {
+            "status": "blocked",
+            "value": null,
+            "unit": "Hz",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:unity_hz": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "phase_margin_deg": {
+            "status": "blocked",
+            "value": null,
+            "unit": "deg",
+            "lower": 0.0,
+            "upper": 180.0,
+            "category": "performance",
+            "observations": {
+              "condition_0:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:phase_margin_deg": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_gain_vv": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V/V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_gain_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_peak_vv": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V/V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_peak_vv": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_up_error_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_up_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_down_error_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_down_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_up_recovery_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_up_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_down_recovery_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_down_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_kick_recovery_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_kick_recovery_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_kick_peak_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_kick_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_peak_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_peak_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "mean_power_w": {
+            "status": "blocked",
+            "value": null,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:mean_power_w": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_cm_error_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:dm_cm_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_dm_coupling_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_dm_coupling_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_high_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:dm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_high_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_high_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_static_error_v": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_1:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_2:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_3:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_4:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_5:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_0:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_1:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_2:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_3:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_4:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "condition_85c_5:cm_static_error_v": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-1",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 76
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 25961,
+              "tool.log": 78167,
+              "report.db": 113585,
+              "complete.txt": 9,
+              "report-1.db": 77063,
+              "complete-1.txt": 9,
+              "tool-1.log": 8219,
+              "runner": 15372,
+              "configuration": 617
+            },
+            "lvs": {
+              "console": 0,
+              "result.json": 262,
+              "tool.log": 36577,
+              "report.db": 160882,
+              "complete.txt": 9,
+              "extracted.spice": 3320,
+              "layer-map.json": 16,
+              "runner": 15372,
+              "configuration": 559
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 386684,
+        "path": "checks/check-2/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "9cbd46158d19b77a57f45f2525488d6d1985c08a1a9366b9b69b13b03115728a",
+          "input:description": "e91e6da40cee799d04bafe195fda01377ba7eedfe5a02df28caed22af564c88c",
+          "input:netlist": "4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c",
+          "input:performance": "f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1",
+          "input:simulation": "8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c",
+          "input:performance_85c": "99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b",
+          "input:ngspice_startup": "290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a",
+          "input:constraints": "bca1a47c7484db8cc6af21bf6be623a10d8a8b2f4caa5ca95ac06c6575defd5a",
+          "input:evaluation": "9ecc973801822cf4ae844afad254b973786498cc1eb3c52afe3a567e951c0071"
+        },
+        "backends": {
+          "layout.artifact": "6a12f777f5df41b9ba4df6e532eb55e1a428b0ebd3635cc4f7f28cca682a4061",
+          "layout.drc": "1af04b1f735e14320a0cfc75ccea715150ed02afb7a77e6797224dff2a539712",
+          "layout.lvs": "06c43ec0564c6988ada119d658c1c4a9140574b21ad697121d6fe5e201d73ff9",
+          "layout.geometry": "6f946e34e4898f441e3f706f4ffbc6bdbc14d94feed3e0bfad8fb289cbc0051f",
+          "layout.extract_rc": "fda032c3c4ddd863e40332bf07fc2c6f54102b1403abc7721d64a9fb18c54010",
+          "circuit.simulate": "19d49f8bcc1d258910573c03768307a8d2b188208bd85d0464e29f8f9e425a73"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 54.94675876799738,
+      "outcome": "passed",
+      "physical_valid": true,
+      "specs_pass": true,
+      "task_success": true,
+      "report": {
+        "format": "json",
+        "bytes": 150804,
+        "path": "checks/check-2/report.json"
+      },
+      "report_id": "check-2",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "passed",
+            "reason": ""
+          },
+          "lvs": {
+            "status": "passed",
+            "reason": ""
+          },
+          "geometry": {
+            "status": "passed",
+            "reason": ""
+          },
+          "parasitics": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_0": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_1": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_2": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_3": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_4": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_5": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_0": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_1": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_2": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_3": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_4": {
+            "status": "passed",
+            "reason": ""
+          },
+          "condition_85c_5": {
+            "status": "passed",
+            "reason": ""
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "passed",
+            "value": 68450.662,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "passed",
+                "value": 68450.662
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "output_cm_v": {
+            "status": "passed",
+            "value": 0.7440547889461,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_1:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_2:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_3:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_4:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_5:output_cm_v": {
+                "status": "passed",
+                "value": 0.7335810948679
+              },
+              "condition_85c_0:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              },
+              "condition_85c_1:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              },
+              "condition_85c_2:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              },
+              "condition_85c_3:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              },
+              "condition_85c_4:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              },
+              "condition_85c_5:output_cm_v": {
+                "status": "passed",
+                "value": 0.7440547889461
+              }
+            },
+            "shortfall": 0,
+            "excess": 0
+          },
+          "output_dm_v": {
+            "status": "passed",
+            "value": -7.43820228483e-05,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              },
+              "condition_1:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              },
+              "condition_2:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              },
+              "condition_3:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              },
+              "condition_4:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              },
+              "condition_5:output_dm_v": {
+                "status": "passed",
+                "value": -7.43820228483e-05
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "bias_v": {
+            "status": "passed",
+            "value": 0.3947826136596,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              },
+              "condition_1:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              },
+              "condition_2:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              },
+              "condition_3:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              },
+              "condition_4:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              },
+              "condition_5:bias_v": {
+                "status": "passed",
+                "value": 0.3947826136596
+              }
+            },
+            "shortfall": 0,
+            "excess": 0
+          },
+          "power_w": {
+            "status": "passed",
+            "value": 0.0006079088026795,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              },
+              "condition_1:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              },
+              "condition_2:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              },
+              "condition_3:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              },
+              "condition_4:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              },
+              "condition_5:power_w": {
+                "status": "passed",
+                "value": 0.0006079088026795
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "dm_gain_db": {
+            "status": "passed",
+            "value": 57.7004,
+            "unit": "dB",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              },
+              "condition_1:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              },
+              "condition_2:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              },
+              "condition_3:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              },
+              "condition_4:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              },
+              "condition_5:dm_gain_db": {
+                "status": "passed",
+                "value": 57.7004
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "unity_hz": {
+            "status": "passed",
+            "value": 17317900.0,
+            "unit": "Hz",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:unity_hz": {
+                "status": "passed",
+                "value": 20469900.0
+              },
+              "condition_1:unity_hz": {
+                "status": "passed",
+                "value": 20469900.0
+              },
+              "condition_2:unity_hz": {
+                "status": "passed",
+                "value": 19293300.0
+              },
+              "condition_3:unity_hz": {
+                "status": "passed",
+                "value": 19293300.0
+              },
+              "condition_4:unity_hz": {
+                "status": "passed",
+                "value": 17317900.0
+              },
+              "condition_5:unity_hz": {
+                "status": "passed",
+                "value": 17317900.0
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "phase_margin_deg": {
+            "status": "passed",
+            "value": 99.53442,
+            "unit": "deg",
+            "lower": 0.0,
+            "upper": 180.0,
+            "category": "performance",
+            "observations": {
+              "condition_0:phase_margin_deg": {
+                "status": "passed",
+                "value": 99.53442
+              },
+              "condition_1:phase_margin_deg": {
+                "status": "passed",
+                "value": 99.53442
+              },
+              "condition_2:phase_margin_deg": {
+                "status": "passed",
+                "value": 85.18292
+              },
+              "condition_3:phase_margin_deg": {
+                "status": "passed",
+                "value": 85.18292
+              },
+              "condition_4:phase_margin_deg": {
+                "status": "passed",
+                "value": 72.1906
+              },
+              "condition_5:phase_margin_deg": {
+                "status": "passed",
+                "value": 72.1906
+              },
+              "condition_85c_0:phase_margin_deg": {
+                "status": "passed",
+                "value": 94.42261
+              },
+              "condition_85c_1:phase_margin_deg": {
+                "status": "passed",
+                "value": 94.42261
+              },
+              "condition_85c_2:phase_margin_deg": {
+                "status": "passed",
+                "value": 80.48311
+              },
+              "condition_85c_3:phase_margin_deg": {
+                "status": "passed",
+                "value": 80.48311
+              },
+              "condition_85c_4:phase_margin_deg": {
+                "status": "passed",
+                "value": 68.0245
+              },
+              "condition_85c_5:phase_margin_deg": {
+                "status": "passed",
+                "value": 68.0245
+              }
+            },
+            "shortfall": 0,
+            "excess": 0
+          },
+          "cm_gain_vv": {
+            "status": "passed",
+            "value": 1.12537,
+            "unit": "V/V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_1:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_2:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_3:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_4:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_5:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.05437
+              },
+              "condition_85c_0:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              },
+              "condition_85c_1:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              },
+              "condition_85c_2:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              },
+              "condition_85c_3:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              },
+              "condition_85c_4:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              },
+              "condition_85c_5:cm_gain_vv": {
+                "status": "passed",
+                "value": 1.12537
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_peak_vv": {
+            "status": "passed",
+            "value": 1.96426,
+            "unit": "V/V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.7219
+              },
+              "condition_1:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.7219
+              },
+              "condition_2:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.78132
+              },
+              "condition_3:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.78132
+              },
+              "condition_4:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.8707
+              },
+              "condition_5:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.8707
+              },
+              "condition_85c_0:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.76768
+              },
+              "condition_85c_1:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.76768
+              },
+              "condition_85c_2:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.84557
+              },
+              "condition_85c_3:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.84557
+              },
+              "condition_85c_4:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.96426
+              },
+              "condition_85c_5:cm_peak_vv": {
+                "status": "passed",
+                "value": 1.96426
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "dm_up_error_v": {
+            "status": "passed",
+            "value": 0.000204839,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_up_error_v": {
+                "status": "passed",
+                "value": 0.000204839
+              },
+              "condition_1:dm_up_error_v": {
+                "status": "passed",
+                "value": 5.6059e-05
+              },
+              "condition_2:dm_up_error_v": {
+                "status": "passed",
+                "value": 0.000204839
+              },
+              "condition_3:dm_up_error_v": {
+                "status": "passed",
+                "value": 5.6059e-05
+              },
+              "condition_4:dm_up_error_v": {
+                "status": "passed",
+                "value": 0.000204839
+              },
+              "condition_5:dm_up_error_v": {
+                "status": "passed",
+                "value": 5.6059e-05
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "dm_down_error_v": {
+            "status": "passed",
+            "value": 7.4382e-05,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              },
+              "condition_1:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              },
+              "condition_2:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              },
+              "condition_3:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              },
+              "condition_4:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              },
+              "condition_5:dm_down_error_v": {
+                "status": "passed",
+                "value": 7.4382e-05
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "cm_up_recovery_v": {
+            "status": "passed",
+            "value": 6.21062e-07,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 8.31067e-09
+              },
+              "condition_1:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 8.37781e-09
+              },
+              "condition_2:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.07409e-09
+              },
+              "condition_3:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.1197e-09
+              },
+              "condition_4:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 2.0358e-09
+              },
+              "condition_5:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 2.05323e-09
+              },
+              "condition_85c_0:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.00541e-07
+              },
+              "condition_85c_1:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.03249e-07
+              },
+              "condition_85c_2:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.18343e-07
+              },
+              "condition_85c_3:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 6.21062e-07
+              },
+              "condition_85c_4:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 3.35392e-07
+              },
+              "condition_85c_5:cm_up_recovery_v": {
+                "status": "passed",
+                "value": 3.38178e-07
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "cm_down_recovery_v": {
+            "status": "passed",
+            "value": 3.66358e-08,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 6.01555e-09
+              },
+              "condition_1:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 6.05165e-09
+              },
+              "condition_2:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 4.21789e-09
+              },
+              "condition_3:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 4.24346e-09
+              },
+              "condition_4:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 1.27803e-09
+              },
+              "condition_5:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 1.28766e-09
+              },
+              "condition_85c_0:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 3.65276e-08
+              },
+              "condition_85c_1:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 3.66358e-08
+              },
+              "condition_85c_2:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 1.0925e-08
+              },
+              "condition_85c_3:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 1.09218e-08
+              },
+              "condition_85c_4:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 7.56714e-09
+              },
+              "condition_85c_5:cm_down_recovery_v": {
+                "status": "passed",
+                "value": 7.62223e-09
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "cm_kick_recovery_v": {
+            "status": "passed",
+            "value": 3.76038e-08,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 1.92306e-08
+              },
+              "condition_1:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 2.51552e-08
+              },
+              "condition_2:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 8.93975e-09
+              },
+              "condition_3:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 1.19022e-08
+              },
+              "condition_4:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 1.34395e-09
+              },
+              "condition_5:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 2.07085e-09
+              },
+              "condition_85c_0:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 1.41327e-08
+              },
+              "condition_85c_1:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 2.17974e-08
+              },
+              "condition_85c_2:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 2.11375e-08
+              },
+              "condition_85c_3:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 3.35819e-08
+              },
+              "condition_85c_4:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 1.79254e-08
+              },
+              "condition_85c_5:cm_kick_recovery_v": {
+                "status": "passed",
+                "value": 3.76038e-08
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "cm_kick_peak_v": {
+            "status": "passed",
+            "value": 0.0643524,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0346334
+              },
+              "condition_1:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0550088
+              },
+              "condition_2:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.032257
+              },
+              "condition_3:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0526291
+              },
+              "condition_4:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0299157
+              },
+              "condition_5:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0521642
+              },
+              "condition_85c_0:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.040344
+              },
+              "condition_85c_1:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0643524
+              },
+              "condition_85c_2:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0376407
+              },
+              "condition_85c_3:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0622948
+              },
+              "condition_85c_4:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0352414
+              },
+              "condition_85c_5:cm_kick_peak_v": {
+                "status": "passed",
+                "value": 0.0616009
+              }
+            },
+            "shortfall": 0,
+            "excess": 0
+          },
+          "dm_peak_v": {
+            "status": "passed",
+            "value": 0.101828,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": 1.2,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_peak_v": {
+                "status": "passed",
+                "value": 0.0999523
+              },
+              "condition_1:dm_peak_v": {
+                "status": "passed",
+                "value": 0.10039
+              },
+              "condition_2:dm_peak_v": {
+                "status": "passed",
+                "value": 0.100035
+              },
+              "condition_3:dm_peak_v": {
+                "status": "passed",
+                "value": 0.100691
+              },
+              "condition_4:dm_peak_v": {
+                "status": "passed",
+                "value": 0.101512
+              },
+              "condition_5:dm_peak_v": {
+                "status": "passed",
+                "value": 0.101828
+              }
+            },
+            "shortfall": 0,
+            "excess": 0
+          },
+          "mean_power_w": {
+            "status": "passed",
+            "value": 0.000607396,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607355
+              },
+              "condition_1:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607393
+              },
+              "condition_2:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607356
+              },
+              "condition_3:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607394
+              },
+              "condition_4:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607357
+              },
+              "condition_5:mean_power_w": {
+                "status": "passed",
+                "value": 0.000607396
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "dm_cm_error_v": {
+            "status": "passed",
+            "value": 0.000264572,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.000208044
+              },
+              "condition_1:dm_cm_error_v": {
+                "status": "passed",
+                "value": 5.7857e-05
+              },
+              "condition_2:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.000208044
+              },
+              "condition_3:dm_cm_error_v": {
+                "status": "passed",
+                "value": 5.7857e-05
+              },
+              "condition_4:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.000208044
+              },
+              "condition_5:dm_cm_error_v": {
+                "status": "passed",
+                "value": 5.7857e-05
+              },
+              "condition_85c_0:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.00026457
+              },
+              "condition_85c_1:dm_cm_error_v": {
+                "status": "passed",
+                "value": 9.62781e-05
+              },
+              "condition_85c_2:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.00026457
+              },
+              "condition_85c_3:dm_cm_error_v": {
+                "status": "passed",
+                "value": 9.62789e-05
+              },
+              "condition_85c_4:dm_cm_error_v": {
+                "status": "passed",
+                "value": 0.000264572
+              },
+              "condition_85c_5:dm_cm_error_v": {
+                "status": "passed",
+                "value": 9.6278e-05
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "cm_dm_coupling_v": {
+            "status": "passed",
+            "value": 8.77773e-06,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.63442e-06
+              },
+              "condition_1:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 7.97816e-06
+              },
+              "condition_2:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.63422e-06
+              },
+              "condition_3:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 7.97816e-06
+              },
+              "condition_4:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.634e-06
+              },
+              "condition_5:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 7.97816e-06
+              },
+              "condition_85c_0:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.72724e-06
+              },
+              "condition_85c_1:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 8.77742e-06
+              },
+              "condition_85c_2:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.72587e-06
+              },
+              "condition_85c_3:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 8.77755e-06
+              },
+              "condition_85c_4:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 3.72566e-06
+              },
+              "condition_85c_5:cm_dm_coupling_v": {
+                "status": "passed",
+                "value": 8.77773e-06
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          },
+          "dm_high_v": {
+            "status": "passed",
+            "value": 0.0997952,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:dm_high_v": {
+                "status": "passed",
+                "value": 0.0997952
+              },
+              "condition_1:dm_high_v": {
+                "status": "passed",
+                "value": -0.0999439
+              },
+              "condition_2:dm_high_v": {
+                "status": "passed",
+                "value": 0.0997952
+              },
+              "condition_3:dm_high_v": {
+                "status": "passed",
+                "value": -0.0999439
+              },
+              "condition_4:dm_high_v": {
+                "status": "passed",
+                "value": 0.0997952
+              },
+              "condition_5:dm_high_v": {
+                "status": "passed",
+                "value": -0.0999439
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_high_v": {
+            "status": "passed",
+            "value": 0.786669,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_high_v": {
+                "status": "passed",
+                "value": 0.786664
+              },
+              "condition_1:cm_high_v": {
+                "status": "passed",
+                "value": 0.786669
+              },
+              "condition_2:cm_high_v": {
+                "status": "passed",
+                "value": 0.786664
+              },
+              "condition_3:cm_high_v": {
+                "status": "passed",
+                "value": 0.786669
+              },
+              "condition_4:cm_high_v": {
+                "status": "passed",
+                "value": 0.786664
+              },
+              "condition_5:cm_high_v": {
+                "status": "passed",
+                "value": 0.786669
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "cm_static_error_v": {
+            "status": "passed",
+            "value": 0.01641890513212,
+            "unit": "V",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "condition_0:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_1:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_2:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_3:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_4:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_5:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.01641890513212
+              },
+              "condition_85c_0:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              },
+              "condition_85c_1:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              },
+              "condition_85c_2:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              },
+              "condition_85c_3:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              },
+              "condition_85c_4:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              },
+              "condition_85c_5:cm_static_error_v": {
+                "status": "passed",
+                "value": 0.005945211053865
+              }
+            },
+            "shortfall": 0,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-2",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 76
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 25506,
+              "tool.log": 78167,
+              "report.db": 113585,
+              "complete.txt": 9,
+              "report-1.db": 46871,
+              "complete-1.txt": 9,
+              "tool-1.log": 8213,
+              "runner": 15372,
+              "configuration": 617
+            },
+            "lvs": {
+              "console": 0,
+              "result.json": 1012,
+              "tool.log": 36588,
+              "report.db": 222943,
+              "complete.txt": 9,
+              "extracted.spice": 3443,
+              "layer-map.json": 16,
+              "runner": 15372,
+              "configuration": 559,
+              "database": 222943,
+              "binding": 236
+            },
+            "geometry": {
+              "console": 0,
+              "result.json": 246,
+              "geometry_runner.py": 7599,
+              "klayout_runner.py": 15372,
+              "configuration": 758
+            },
+            "parasitics": {
+              "port_aliases": 153,
+              "alias_helper": 2259,
+              "alias_console": 0,
+              "extraction.gds": 386684,
+              "preparation-check.json": 137,
+              "console": 2086,
+              "script": 3129,
+              "interface": 194,
+              "interface_checker": 4159,
+              "interface_check": 142,
+              "extracted_netlist": 92286,
+              "extraction.ext": 54809,
+              "resistance.ext": 109250,
+              "feedback.tcl": 0,
+              "topology.spice": 14954,
+              "netlist": 92286
+            },
+            "condition_0": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 50014,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 388503
+            },
+            "condition_1": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 51940,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 388647
+            },
+            "condition_2": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 50014,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387831
+            },
+            "condition_3": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 51940,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387783
+            },
+            "condition_4": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 50014,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387735
+            },
+            "condition_5": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 51940,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387735
+            },
+            "condition_85c_0": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 63669,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 388503
+            },
+            "condition_85c_1": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 66994,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 388647
+            },
+            "condition_85c_2": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 63669,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387783
+            },
+            "condition_85c_3": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 66994,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387831
+            },
+            "condition_85c_4": {
+              "parameters": 92,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 63669,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387639
+            },
+            "condition_85c_5": {
+              "parameters": 94,
+              "effective_startup": 423,
+              "console": 513,
+              "log": 66994,
+              "cm": 58019,
+              "dm": 173356,
+              "op": 398,
+              "transient": 387735
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    }
+  ],
+  "prior_plans": [],
+  "attempts": [],
+  "image": {
+    "status": "complete",
+    "width": 4096,
+    "height": 707,
+    "top_cell": "amp_023_fer_fd2s",
+    "bbox_um": [
+      1.75,
+      -58.95,
+      803.28,
+      26.45
+    ],
+    "klayout_version": "0.30.13",
+    "oversampling": 2,
+    "layer_style": "KLayout default colors; all layers visible",
+    "layers": [
+      "8/0",
+      "19/0",
+      "10/0",
+      "29/0",
+      "30/0",
+      "49/0",
+      "50/0",
+      "66/0",
+      "67/0",
+      "126/0",
+      "125/0",
+      "1/0",
+      "5/0",
+      "6/0",
+      "7/0",
+      "14/0",
+      "28/0",
+      "111/0",
+      "128/0",
+      "31/0",
+      "40/0",
+      "52/0",
+      "36/0",
+      "129/0",
+      "10/25",
+      "63/0",
+      "8/2",
+      "5/2",
+      "51/0"
+    ],
+    "renderer_image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875"
+  }
+}

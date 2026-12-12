@@ -1,0 +1,1288 @@
+{
+  "format": "participant-result",
+  "identity": {
+    "endpoint": null,
+    "image": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+    "benchmark": {
+      "version": "0.9.1",
+      "commit": "1f11ef9109a191ef121a2a6ac168eb86b7c4fd75"
+    },
+    "cli_version": "2.1.277 (Claude Code)",
+    "plan": [
+      {
+        "harness": "claude-code",
+        "harness_home": "/home/agent/claude-profile",
+        "model": "deepseek-flash",
+        "repetitions": 1,
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null,
+          "name": "core",
+          "split": "test",
+          "index_sha256": "9750ab6f6be48d706b375b9734e955aa56e2a681306791739f0e199b6a006386",
+          "local_files_only": false
+        },
+        "name": "bare6-medium",
+        "effort": "medium",
+        "resolved": {
+          "harness": "claude-code",
+          "model": "deepseek-flash",
+          "effort_requested": "medium",
+          "effort_resolved": "medium",
+          "effort_source": "experiment",
+          "provider_effective_effort": null,
+          "auth_method": "api"
+        },
+        "tasks": [
+          "sky130A.sky130_ef_ip__ccomp3v.ccomp3v"
+        ]
+      }
+    ],
+    "inputs": {
+      "sky130A.sky130_ef_ip__ccomp3v.ccomp3v": {
+        "dataset": {
+          "source": "/home/agent/iclayout-data-local",
+          "commit": null
+        },
+        "case_sha256": "84f65a49c127f0ce3b6b57952bcf62b4ddfbd64c5cdebda2cf6a0ce30f893853",
+        "pdk_sha256": "8fdd94c1914f1335123ea06e0014aee00f1384d5ceaa055cccf3373320e3096d",
+        "pdk_files_sha256": {},
+        "inputs": {
+          "description": "a4883e97df285991c8e7e01d61a313a31e0cde56a0249c8378ada0c4726eb742",
+          "netlist": "7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+          "performance": "0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+          "ngspice_startup": "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+          "constraints": "dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+          "evaluation": "d5d2b1c4bbfc6ca2f24ad7b0f98cc27be2045864d01f3db95d20bbae78a5ecc0"
+        }
+      }
+    }
+  },
+  "state": "finished",
+  "summary": {
+    "name": "bare6-medium",
+    "harness": "claude-code",
+    "model": "deepseek-flash",
+    "effort_requested": "medium",
+    "effort_resolved": "medium",
+    "effort_source": "experiment",
+    "provider_effective_effort": null,
+    "auth_method": "api",
+    "failure": {
+      "category": "task_failure",
+      "source": "independent_evaluator",
+      "code": "fail",
+      "scope": "session",
+      "retryable": false,
+      "stop_dispatch": false
+    },
+    "state": "finished",
+    "session_id": "14b93bc60d91491d805829f0331da9d0",
+    "outcome": "fail",
+    "score": 0.0,
+    "task_success": false,
+    "evaluation_mode": "self_run",
+    "harness_error": null,
+    "result": "result.json",
+    "repetition": 1,
+    "directory": "sky130A.sky130_ef_ip__ccomp3v.ccomp3v/20261212-112952-490394",
+    "task": "sky130A.sky130_ef_ip__ccomp3v.ccomp3v"
+  },
+  "files": [
+    "final.gds",
+    "evaluation/plan.json",
+    "evaluation/inputs/289e8a03a9d5f063d307a6b458599e9d25b0cc746b4204aa187e6342af0b683f",
+    "evaluation/inputs/dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+    "evaluation/inputs/7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+    "evaluation/inputs/b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+    "evaluation/inputs/0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+    "evaluation/inputs/0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd",
+    "evaluation/artifact-console",
+    "evaluation/artifact-result.json",
+    "evaluation/artifact-runner",
+    "evaluation/artifact-configuration",
+    "evaluation/drc-support_manifest",
+    "evaluation/drc-result.json",
+    "evaluation/drc-tool.log",
+    "evaluation/drc-report.db",
+    "evaluation/drc-complete.txt",
+    "evaluation/drc-configuration",
+    "evaluation/lvs-support_manifest",
+    "evaluation/lvs-console",
+    "evaluation/lvs-extracted.spice",
+    "evaluation/lvs-native.spice",
+    "evaluation/lvs-script",
+    "evaluation/lvs-netgen%3Aconsole",
+    "evaluation/lvs-netgen%3Acomparison.json",
+    "evaluation/lvs-netgen%3Acomparison.out",
+    "evaluation/lvs-netgen_script",
+    "evaluation/report.json",
+    "agent.jsonl",
+    "native/claude/debug/78a42815fdd341b38dda728d5ab7e3e1.log",
+    "native/claude/projects/-home-agent-experiments-20261211-bare-agent-sweep6-claude-deepseek-flash-medium-sky130A-sky130-ef-ip--ccomp3v-ccomp3v-20261212-112952-490394--runtime-participant--private-workspace/b0c85741-f665-4502-9cb5-bef000b9e8b8.jsonl",
+    "native/native/isolation.json",
+    "evaluation/events.jsonl",
+    "checks/check-1/candidate.gds",
+    "checks/check-1/report.json",
+    "checks/check-1/participant-report.json",
+    "checks/check-1/evaluation/plan.json",
+    "checks/check-1/evaluation/inputs/6880e61d5f0d3ffd98c668cea61f8800b188e9e21ca5692768b3ef347626b15a",
+    "checks/check-1/evaluation/inputs/dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+    "checks/check-1/evaluation/inputs/7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+    "checks/check-1/evaluation/inputs/b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+    "checks/check-1/evaluation/inputs/0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+    "checks/check-1/evaluation/inputs/0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd",
+    "checks/check-1/evaluation/artifact-console",
+    "checks/check-1/evaluation/artifact-result.json",
+    "checks/check-1/evaluation/artifact-runner",
+    "checks/check-1/evaluation/artifact-configuration",
+    "checks/check-1/evaluation/drc-support_manifest",
+    "checks/check-1/evaluation/drc-result.json",
+    "checks/check-1/evaluation/drc-tool.log",
+    "checks/check-1/evaluation/drc-configuration",
+    "checks/check-1/evaluation/lvs-support_manifest",
+    "checks/check-1/evaluation/lvs-console",
+    "checks/check-1/evaluation/lvs-extracted.spice",
+    "checks/check-1/evaluation/lvs-native.spice",
+    "checks/check-1/evaluation/lvs-complete.txt",
+    "checks/check-1/evaluation/lvs-script",
+    "checks/check-1/evaluation/lvs-netgen%3Aconsole",
+    "checks/check-1/evaluation/lvs-netgen%3Acomparison.json",
+    "checks/check-1/evaluation/lvs-netgen%3Acomparison.out",
+    "checks/check-1/evaluation/lvs-netgen_script",
+    "checks/check-1/evaluation/report.json",
+    "checks/check-2/candidate.gds",
+    "checks/check-2/report.json",
+    "checks/check-2/participant-report.json",
+    "checks/check-2/evaluation/plan.json",
+    "checks/check-2/evaluation/inputs/289e8a03a9d5f063d307a6b458599e9d25b0cc746b4204aa187e6342af0b683f",
+    "checks/check-2/evaluation/inputs/dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+    "checks/check-2/evaluation/inputs/7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+    "checks/check-2/evaluation/inputs/b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+    "checks/check-2/evaluation/inputs/0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+    "checks/check-2/evaluation/inputs/0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd",
+    "checks/check-2/evaluation/artifact-console",
+    "checks/check-2/evaluation/artifact-result.json",
+    "checks/check-2/evaluation/artifact-runner",
+    "checks/check-2/evaluation/artifact-configuration",
+    "checks/check-2/evaluation/drc-support_manifest",
+    "checks/check-2/evaluation/drc-result.json",
+    "checks/check-2/evaluation/drc-tool.log",
+    "checks/check-2/evaluation/drc-report.db",
+    "checks/check-2/evaluation/drc-complete.txt",
+    "checks/check-2/evaluation/drc-configuration",
+    "checks/check-2/evaluation/lvs-support_manifest",
+    "checks/check-2/evaluation/lvs-console",
+    "checks/check-2/evaluation/lvs-extracted.spice",
+    "checks/check-2/evaluation/lvs-native.spice",
+    "checks/check-2/evaluation/lvs-script",
+    "checks/check-2/evaluation/lvs-netgen%3Aconsole",
+    "checks/check-2/evaluation/lvs-netgen%3Acomparison.json",
+    "checks/check-2/evaluation/lvs-netgen%3Acomparison.out",
+    "checks/check-2/evaluation/lvs-netgen_script",
+    "checks/check-2/evaluation/report.json",
+    "worker-events.jsonl",
+    "service-http.jsonl",
+    "service-lifecycle.jsonl",
+    "service-launch.jsonl",
+    "layout.png"
+  ],
+  "evaluation": {
+    "budget": {
+      "command_remaining_seconds": 0,
+      "evaluation_remaining_seconds": 0,
+      "message": "Session complete.",
+      "overrun_seconds": 0,
+      "phase": "complete",
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 10800
+      },
+      "remaining_seconds": 0,
+      "settlement_remaining_seconds": 0,
+      "solve_remaining_seconds": 0
+    },
+    "condition": {
+      "configuration_sha256": "2cd7c76fbfb49ae4610cdc9bed7f81172ed7a1c8ea3966260815a70cd29e3afa",
+      "harness_id": "iclayout-claude-code",
+      "harness_kind": "agent",
+      "harness_version": "1",
+      "model": "deepseek-flash",
+      "prompt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "diagnostics": {
+      "completed": 2,
+      "elapsed_seconds": 17.43706580498838,
+      "requests": 2
+    },
+    "evaluation_mode": "self_run",
+    "evidence": [],
+    "failure_category": null,
+    "failure_reason": "drc: failed; lvs: failed; geometry: blocked; parasitics: blocked; low_cm: blocked; mid_cm: blocked; high_cm: blocked",
+    "failure_scope": "session",
+    "limits": {
+      "checkpoint": {
+        "compression_level": 1,
+        "idle_seconds": 60,
+        "total_seconds": 300
+      },
+      "cpus": null,
+      "max_candidate_bytes": 10485760,
+      "max_command_seconds": null,
+      "max_file_bytes": 4194304,
+      "max_log_bytes": 4194304,
+      "max_response_bytes": 8388608,
+      "memory_mb": null,
+      "opinion_requests": 0,
+      "phase_budgets": {
+        "command_seconds": null,
+        "evaluation_seconds": null,
+        "settlement_seconds": 60,
+        "solve_seconds": 10800
+      },
+      "pids": null,
+      "wall_seconds": 10800,
+      "workspace_mb": 2048
+    },
+    "metrics": {
+      "fall_delay": {
+        "aggregation": "max",
+        "baseline": [
+          "source_low_cm:fall_delay",
+          "source_mid_cm:fall_delay",
+          "source_high_cm:fall_delay"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "degradation",
+        "observations": {
+          "high_cm:fall_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:fall_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:fall_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-08,
+        "status": "blocked",
+        "unit": "s",
+        "upper": null,
+        "value": null
+      },
+      "functional_area": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "physical",
+        "dimension": null,
+        "direction": "minimize",
+        "lower": null,
+        "normalization": null,
+        "observations": {
+          "geometry:area": {
+            "reason": "Prerequisites did not pass: drc, lvs",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "blocked",
+        "unit": "um2",
+        "upper": null,
+        "value": null
+      },
+      "high_level": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "target",
+        "lower": 1.6,
+        "normalization": null,
+        "observations": {
+          "high_cm:high_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:high_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:high_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "blocked",
+        "unit": "V",
+        "upper": 1.9,
+        "value": null
+      },
+      "low_level": {
+        "aggregation": "max",
+        "baseline": [],
+        "category": "performance",
+        "dimension": null,
+        "direction": "target",
+        "lower": -0.1,
+        "normalization": null,
+        "observations": {
+          "high_cm:low_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:low_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:low_level": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": null,
+        "status": "blocked",
+        "unit": "V",
+        "upper": 0.2,
+        "value": null
+      },
+      "rise_delay": {
+        "aggregation": "max",
+        "baseline": [
+          "source_low_cm:rise_delay",
+          "source_mid_cm:rise_delay",
+          "source_high_cm:rise_delay"
+        ],
+        "category": "performance",
+        "dimension": "response",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "degradation",
+        "observations": {
+          "high_cm:rise_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:rise_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:rise_delay": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 1e-08,
+        "status": "blocked",
+        "unit": "s",
+        "upper": null,
+        "value": null
+      },
+      "supply_power": {
+        "aggregation": "max",
+        "baseline": [
+          "source_low_cm:supply_power",
+          "source_mid_cm:supply_power",
+          "source_high_cm:supply_power"
+        ],
+        "category": "performance",
+        "dimension": "supply",
+        "direction": "minimize",
+        "lower": 0.0,
+        "normalization": "saturating_ratio",
+        "observations": {
+          "high_cm:supply_power": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:supply_power": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:supply_power": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 0.0001,
+        "status": "blocked",
+        "unit": "W",
+        "upper": null,
+        "value": null
+      },
+      "trip_voltage": {
+        "aggregation": "max",
+        "baseline": [
+          "source_low_cm:trip_voltage",
+          "source_mid_cm:trip_voltage",
+          "source_high_cm:trip_voltage"
+        ],
+        "category": "performance",
+        "dimension": "bias",
+        "direction": "target",
+        "lower": null,
+        "normalization": "target",
+        "observations": {
+          "high_cm:trip_voltage": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "low_cm:trip_voltage": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          },
+          "mid_cm:trip_voltage": {
+            "reason": "Prerequisites did not pass: parasitics",
+            "status": "blocked"
+          }
+        },
+        "quality_target": null,
+        "quality_target_rationale": null,
+        "scale": 0.0001,
+        "status": "blocked",
+        "unit": "V",
+        "upper": null,
+        "value": null
+      }
+    },
+    "outcome": "fail",
+    "phase": "complete",
+    "protocol": "layout-http",
+    "provenance": {
+      "candidate": "server_observed",
+      "condition": "participant_reported",
+      "interaction": "server_observed",
+      "usage": "unknown"
+    },
+    "score": {
+      "area": null,
+      "components": {
+        "E": null,
+        "G": 0.0,
+        "Q": null
+      },
+      "credited_metrics": {},
+      "dimensions": {},
+      "maximum": 100,
+      "method": "layout",
+      "metrics": {},
+      "reference": 100,
+      "value": 0.0,
+      "weights": {
+        "fall_delay": 0.3,
+        "functional_area": 0.2,
+        "rise_delay": 0.3,
+        "supply_power": 0.0,
+        "trip_voltage": 0.2
+      }
+    },
+    "session_id": "14b93bc60d91491d805829f0331da9d0",
+    "state": "complete",
+    "submission": {
+      "accepted_at": "2026-12-12T06:17:42.783322+00:00",
+      "candidate_sha256": "289e8a03a9d5f063d307a6b458599e9d25b0cc746b4204aa187e6342af0b683f",
+      "sequence": 3,
+      "size_bytes": 914866,
+      "submission_id": "3"
+    },
+    "task_id": "sky130A.sky130_ef_ip__ccomp3v.ccomp3v",
+    "task_success": false,
+    "termination": "completed",
+    "tool_failures": {},
+    "tool_identity": {
+      "evaluator": {
+        "backends": {
+          "circuit.simulate": "0e84d8708b7dd2af4b51fdd469487fa59e77de1c69d31e0cfd6e0bd7a081c9a4",
+          "layout.artifact": "b07f58b8a5cfe52570b900a17a412c3adef2f704f5dbc07aa056fd04675e30de",
+          "layout.drc": "4bee09a3f43885242e807f219005538d6b9b0600943dca611eb233f3fcc29b7d",
+          "layout.extract_rc": "e785ef212df7518477119af564e7021d9ec8236229b996453a0df44af5a3a342",
+          "layout.geometry": "efd94fc0e9da050f017741b93e7c8a0813d79490dc0c05347ac5f25f93dbc9d6",
+          "layout.lvs": "30013c87fd8c598588ceaefa4c218754e83f5fe66cc6e2f64d4c4946f4a9901e"
+        },
+        "format": "evaluator",
+        "implementation": {
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48"
+        },
+        "inputs": {
+          "input:constraints": "dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+          "input:description": "a4883e97df285991c8e7e01d61a313a31e0cde56a0249c8378ada0c4726eb742",
+          "input:evaluation": "d5d2b1c4bbfc6ca2f24ad7b0f98cc27be2045864d01f3db95d20bbae78a5ecc0",
+          "input:netlist": "7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+          "input:ngspice_startup": "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+          "input:performance": "0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+          "task": "0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd"
+        },
+        "plan_sha256": "d5d2b1c4bbfc6ca2f24ad7b0f98cc27be2045864d01f3db95d20bbae78a5ecc0",
+        "task_sha256": "84f65a49c127f0ce3b6b57952bcf62b4ddfbd64c5cdebda2cf6a0ce30f893853"
+      },
+      "image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875",
+      "public_revision": "sha256:a830377010261130a1d44137cdd66fd14849dde895c15c1ce1484cf72f7457bf",
+      "solver_resources": {
+        "manifest.json": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "pdk-environment.json": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "pdks/sky130A": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/klayout/drc/sky130A_mr.drc": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/kpex/LICENSE.klayout-pex": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/kpex/kpex/rule_decks/auto_name_layers.rb": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/kpex/kpex/sky130.lvs": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/kpex/sky130A_tech.pb.json": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/magic/sky130A-cifin.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/magic/sky130A-cifout.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/magic/sky130A-drc.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/magic/sky130A-extract.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/magic/sky130A.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/models/sky130A": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A-cifin.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A-cifout.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A-drc.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A-extract.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A.tech": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056",
+        "support/physical/sky130A_setup.tcl": "eeb20479b71da50c9ea0043c08c865cdba701330c09b69d0e8e20b9d62e77056"
+      }
+    },
+    "usage": {
+      "cached_input_tokens": null,
+      "cost": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_output_tokens": null
+    },
+    "task_sha256": "84f65a49c127f0ce3b6b57952bcf62b4ddfbd64c5cdebda2cf6a0ce30f893853"
+  },
+  "top_cell": "sky130_ef_ip__ccomp3v_cl",
+  "harness_stderr": "[claude-code:unrecognized_model] {\"model\":\"deepseek-flash\",\"query_source\":\"sdk\"}\n",
+  "execution": {
+    "error": null,
+    "failure": null,
+    "exit_code": 0,
+    "elapsed_seconds": 6890.5,
+    "final_receipt": {
+      "accepted_at": "2026-12-12T06:17:42.783322+00:00",
+      "sequence": 3,
+      "size_bytes": 914866,
+      "submission_id": "3"
+    }
+  },
+  "model_usage": {
+    "provenance": "participant_reported",
+    "aggregation": "sum_known",
+    "model": "deepseek-flash",
+    "requests": [
+      {
+        "id": "b0c85741-f665-4502-9cb5-bef000b9e8b8:deepseek-flash",
+        "model": "deepseek-flash",
+        "input_tokens": 36167420,
+        "uncached_input_tokens": 1897212,
+        "cached_input_tokens": 34270208,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 608722,
+        "reasoning_output_tokens": 462752,
+        "currency": "USD",
+        "source": "agent.jsonl:modelUsage",
+        "scope": "session",
+        "cost": null,
+        "cost_source": null
+      }
+    ],
+    "request_count": null,
+    "record_count": 1,
+    "tokens": {
+      "input_tokens": 36167420,
+      "uncached_input_tokens": 1897212,
+      "cached_input_tokens": 34270208,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 608722,
+      "reasoning_output_tokens": 462752
+    },
+    "api_seconds": 3981.724,
+    "wall_seconds": 6890.5,
+    "cost": null,
+    "currency": "USD",
+    "cost_source": null,
+    "pricing": null,
+    "coverage": {
+      "input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "uncached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cached_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "cache_write_input_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "reasoning_output_tokens": {
+        "known": 1,
+        "missing": 0
+      },
+      "elapsed_seconds": {
+        "known": 0,
+        "missing": 1
+      },
+      "cost": {
+        "known": 0,
+        "missing": 1
+      }
+    }
+  },
+  "checks": [
+    {
+      "sequence": 1,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 964200,
+        "path": "checks/check-1/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd",
+          "input:description": "a4883e97df285991c8e7e01d61a313a31e0cde56a0249c8378ada0c4726eb742",
+          "input:netlist": "7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+          "input:performance": "0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+          "input:ngspice_startup": "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+          "input:constraints": "dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+          "input:evaluation": "d5d2b1c4bbfc6ca2f24ad7b0f98cc27be2045864d01f3db95d20bbae78a5ecc0"
+        },
+        "backends": {
+          "layout.artifact": "b07f58b8a5cfe52570b900a17a412c3adef2f704f5dbc07aa056fd04675e30de",
+          "layout.drc": "4bee09a3f43885242e807f219005538d6b9b0600943dca611eb233f3fcc29b7d",
+          "layout.lvs": "30013c87fd8c598588ceaefa4c218754e83f5fe66cc6e2f64d4c4946f4a9901e",
+          "layout.geometry": "efd94fc0e9da050f017741b93e7c8a0813d79490dc0c05347ac5f25f93dbc9d6",
+          "layout.extract_rc": "e785ef212df7518477119af564e7021d9ec8236229b996453a0df44af5a3a342",
+          "circuit.simulate": "0e84d8708b7dd2af4b51fdd469487fa59e77de1c69d31e0cfd6e0bd7a081c9a4"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 8.420305519990507,
+      "outcome": "failed",
+      "physical_valid": false,
+      "specs_pass": null,
+      "task_success": false,
+      "report": {
+        "format": "json",
+        "bytes": 32008,
+        "path": "checks/check-1/report.json"
+      },
+      "report_id": "check-1",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "error",
+            "reason": "KLayout did not produce a complete check report"
+          },
+          "lvs": {
+            "status": "failed",
+            "reason": "Netgen LVS mismatch"
+          },
+          "geometry": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, lvs"
+          },
+          "parasitics": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, geometry, lvs"
+          },
+          "low_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "mid_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "high_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "blocked",
+            "value": null,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: drc, lvs"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "trip_voltage": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "rise_delay": {
+            "status": "blocked",
+            "value": null,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "fall_delay": {
+            "status": "blocked",
+            "value": null,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "supply_power": {
+            "status": "blocked",
+            "value": null,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "high_level": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 1.6,
+            "upper": 1.9,
+            "category": "performance",
+            "observations": {
+              "low_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "low_level": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": -0.1,
+            "upper": 0.2,
+            "category": "performance",
+            "observations": {
+              "low_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-1",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 84
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 126,
+              "tool.log": 365,
+              "report.db": 0,
+              "complete.txt": 0,
+              "runner": 15372,
+              "configuration": 328
+            },
+            "lvs": {
+              "console": 3637,
+              "extracted.spice": 21041,
+              "native.spice": 18153,
+              "complete.txt": 9,
+              "script": 621,
+              "netgen:console": 10460,
+              "netgen:comparison.json": 5549,
+              "netgen:comparison.out": 12897,
+              "netgen:complete.txt": 9,
+              "netgen_script": 278
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "accepted": true,
+      "candidate": {
+        "format": "gds",
+        "bytes": 914866,
+        "path": "checks/check-2/candidate.gds"
+      },
+      "tool_identity": {
+        "format": "evaluator",
+        "inputs": {
+          "task": "0141d523931b888febd6ff537b93e74642825c08a494bdf4f5926caea94727cd",
+          "input:description": "a4883e97df285991c8e7e01d61a313a31e0cde56a0249c8378ada0c4726eb742",
+          "input:netlist": "7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5",
+          "input:performance": "0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb",
+          "input:ngspice_startup": "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426",
+          "input:constraints": "dff9044dad2369fa31375d67c812c3f6570c45555579f6427f8816e621d0318b",
+          "input:evaluation": "d5d2b1c4bbfc6ca2f24ad7b0f98cc27be2045864d01f3db95d20bbae78a5ecc0"
+        },
+        "backends": {
+          "layout.artifact": "b07f58b8a5cfe52570b900a17a412c3adef2f704f5dbc07aa056fd04675e30de",
+          "layout.drc": "4bee09a3f43885242e807f219005538d6b9b0600943dca611eb233f3fcc29b7d",
+          "layout.lvs": "30013c87fd8c598588ceaefa4c218754e83f5fe66cc6e2f64d4c4946f4a9901e",
+          "layout.geometry": "efd94fc0e9da050f017741b93e7c8a0813d79490dc0c05347ac5f25f93dbc9d6",
+          "layout.extract_rc": "e785ef212df7518477119af564e7021d9ec8236229b996453a0df44af5a3a342",
+          "circuit.simulate": "0e84d8708b7dd2af4b51fdd469487fa59e77de1c69d31e0cfd6e0bd7a081c9a4"
+        },
+        "implementation": {
+          "evaluation/runner.py": "572faec84b34306dfea76040d4d2674100e7d51a8f66e1d18dd9ac60fa751dad",
+          "evaluation/contracts.py": "4bbd2111d897018f128aea3590bb05bf69e5c967326c1a264d3677512a491f25",
+          "evaluation/__init__.py": "d4238cc806922a912c10292bbe8092db69891edb2a00be4266c81e1892ac038f",
+          "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406",
+          "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+          "files.py": "5a24de94d00e516bb65ea31cd73b1ef19c122224258c5e29b9030a46fe975f48",
+          "execution/tools/budget.py": "0eeb4e2057252e0ba916aff9655092d14f93b8908ebf7691b98021b92951c7ed",
+          "execution/tools/diagnostics.py": "9ee4a9b421b7491c1cd8bd8cd1c03c6214cd20f720fe2670ea9a72713a01b7af"
+        }
+      },
+      "elapsed_seconds": 9.016760284997872,
+      "outcome": "failed",
+      "physical_valid": false,
+      "specs_pass": null,
+      "task_success": false,
+      "report": {
+        "format": "json",
+        "bytes": 32000,
+        "path": "checks/check-2/report.json"
+      },
+      "report_id": "check-2",
+      "error": null,
+      "details": {
+        "jobs": {
+          "artifact": {
+            "status": "passed",
+            "reason": ""
+          },
+          "drc": {
+            "status": "failed",
+            "reason": "Unexpected DRC violations found"
+          },
+          "lvs": {
+            "status": "failed",
+            "reason": "Netgen LVS mismatch"
+          },
+          "geometry": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, lvs"
+          },
+          "parasitics": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: drc, geometry, lvs"
+          },
+          "low_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "mid_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          },
+          "high_cm": {
+            "status": "blocked",
+            "reason": "Prerequisites did not pass: parasitics"
+          }
+        },
+        "metrics": {
+          "functional_area": {
+            "status": "blocked",
+            "value": null,
+            "unit": "um2",
+            "lower": null,
+            "upper": null,
+            "category": "physical",
+            "observations": {
+              "geometry:area": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: drc, lvs"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "trip_voltage": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": null,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:trip_voltage": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "rise_delay": {
+            "status": "blocked",
+            "value": null,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:rise_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "fall_delay": {
+            "status": "blocked",
+            "value": null,
+            "unit": "s",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:fall_delay": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "supply_power": {
+            "status": "blocked",
+            "value": null,
+            "unit": "W",
+            "lower": 0.0,
+            "upper": null,
+            "category": "performance",
+            "observations": {
+              "low_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:supply_power": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "high_level": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": 1.6,
+            "upper": 1.9,
+            "category": "performance",
+            "observations": {
+              "low_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:high_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          },
+          "low_level": {
+            "status": "blocked",
+            "value": null,
+            "unit": "V",
+            "lower": -0.1,
+            "upper": 0.2,
+            "category": "performance",
+            "observations": {
+              "low_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "mid_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              },
+              "high_cm:low_level": {
+                "status": "blocked",
+                "reason": "Prerequisites did not pass: parasitics"
+              }
+            },
+            "shortfall": null,
+            "excess": null
+          }
+        },
+        "omitted_jobs": 0,
+        "omitted_metrics": 0,
+        "files": {
+          "root": "/checks/check-2",
+          "jobs": {
+            "artifact": {
+              "console": 0,
+              "result.json": 57,
+              "tool.log": 0,
+              "runner": 15372,
+              "configuration": 84
+            },
+            "drc": {
+              "console": 0,
+              "result.json": 5628,
+              "tool.log": 95277,
+              "report.db": 84391,
+              "complete.txt": 9,
+              "runner": 15372,
+              "configuration": 328
+            },
+            "lvs": {
+              "console": 3530,
+              "extracted.spice": 21078,
+              "native.spice": 18191,
+              "complete.txt": 9,
+              "script": 621,
+              "netgen:console": 10460,
+              "netgen:comparison.json": 5554,
+              "netgen:comparison.out": 13073,
+              "netgen:complete.txt": 9,
+              "netgen_script": 278
+            }
+          },
+          "omitted_files": 0
+        }
+      }
+    }
+  ],
+  "prior_plans": [],
+  "attempts": [],
+  "image": {
+    "status": "complete",
+    "width": 3159,
+    "height": 4096,
+    "top_cell": "sky130_ef_ip__ccomp3v_cl",
+    "bbox_um": [
+      -4.7700000000000005,
+      -0.005,
+      70.62,
+      100.13
+    ],
+    "klayout_version": "0.30.13",
+    "oversampling": 2,
+    "layer_style": "KLayout default colors; all layers visible",
+    "layers": [
+      "65/20",
+      "93/44",
+      "125/20",
+      "66/20",
+      "75/20",
+      "66/44",
+      "95/20",
+      "67/20",
+      "67/44",
+      "68/20",
+      "67/5",
+      "64/20",
+      "94/20",
+      "86/20",
+      "66/13",
+      "65/44",
+      "81/4",
+      "236/0",
+      "83/44",
+      "68/5",
+      "68/16",
+      "67/16",
+      "81/23",
+      "78/44",
+      "68/44",
+      "69/20",
+      "69/5",
+      "70/20",
+      "69/44"
+    ],
+    "renderer_image_id": "sha256:ff296f1373b803c1644c889c6fbdf2ee5b68f4057035ab2c91a86094b1872875"
+  }
+}

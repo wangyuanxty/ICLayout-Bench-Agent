@@ -33,9 +33,10 @@ tracked** in this repository; fetch them with the commands below.
 
 ## Results
 
-| Run | Task | Harness / model / effort | Score | Outcome |
+| Run | Tasks | Harness / model / effort | Score | Outcome |
 |---|---|---|---|---|
 | [20261211-nand2-claude-deepseek-flash-medium](experiments/20261211-nand2-claude-deepseek-flash-medium/) | `NAND2_X1` | Claude Code / `deepseek-flash` / medium | **86.92** | pass |
+| [20261211-bare-agent-sweep6-claude-deepseek-flash-medium](experiments/20261211-bare-agent-sweep6-claude-deepseek-flash-medium/) | 6 public tasks | Claude Code / `deepseek-flash` / medium | mean **41.84** (5 scored) | 4 pass, 1 fail, 1 error |
 
 See [experiments/](experiments/) for scored artifacts and [test/](test/) for
 environment and evaluator smoke-test evidence.
