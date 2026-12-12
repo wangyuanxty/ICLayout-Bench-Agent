@@ -67,8 +67,10 @@ on the remote worker:
 
 ## Caveats
 
-- The gateway exposes the model as `deepseek-flash`; this need not be the same
-  release as the paper's "DeepSeek Flash (V4.1 Flash, 1017)" evaluated with DSH.
+- The gateway's `deepseek-flash` alias is the same DeepSeek Flash V4.1
+  (1017 release) model as the paper. The remaining differences are the
+  harness (Claude Code vs the paper's DSH) and the effort setting (medium vs
+  the paper's high/max); effort labels are provider-specific.
 - Claude Code was launched without Bubblewrap locally because it failed to
   start the layout MCP server inside Bubblewrap
   (`posix_spawn 'stdio'` on 2.1.277 and 2.1.341). MCP relay, Docker EDA
